@@ -1,0 +1,4 @@
+﻿platform,external_post_id,username,text,published_at
+telegram,TEST-TG-001,test_channel,Ransomware activity reported in a banking discussion,2026-12-01
+x,TEST-X-001,test_user,Discussion about leaked banking credentials,2026-12-02
+youtube,TEST-YT-001,test_channel,Analysis of a fictional bank data breach,2026-12-03

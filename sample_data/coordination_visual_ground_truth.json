@@ -1,0 +1,982 @@
+{
+    "investigation_id": 4,
+    "source_investigation_id": 2,
+    "dataset_type": "synthetic_controlled_experiment",
+    "random_seed": 42,
+    "description": "Cloned coordination benchmark with controlled profile-image reuse across coordinated and organic accounts.",
+    "source_statistics": {
+        "accounts": 58,
+        "posts": 206,
+        "labelled_posts": 200,
+        "coordinated_accounts": 20,
+        "organic_accounts": 38
+    },
+    "coordination_ground_truth": {
+        "post_labels": {
+            "SIM-POST-0001": {
+                "narrative": "financial_instability",
+                "coordination_group": "CL-001"
+            },
+            "SIM-POST-0002": {
+                "narrative": "financial_instability",
+                "coordination_group": "CL-001"
+            },
+            "SIM-POST-0003": {
+                "narrative": "financial_instability",
+                "coordination_group": "CL-001"
+            },
+            "SIM-POST-0004": {
+                "narrative": "financial_instability",
+                "coordination_group": "CL-001"
+            },
+            "SIM-POST-0005": {
+                "narrative": "financial_instability",
+                "coordination_group": "CL-001"
+            },
+            "SIM-POST-0006": {
+                "narrative": "financial_instability",
+                "coordination_group": "CL-001"
+            },
+            "SIM-POST-0007": {
+                "narrative": "financial_instability",
+                "coordination_group": "CL-001"
+            },
+            "SIM-POST-0008": {
+                "narrative": "financial_instability",
+                "coordination_group": "CL-001"
+            },
+            "SIM-POST-0009": {
+                "narrative": "withdrawal_panic",
+                "coordination_group": "CL-002"
+            },
+            "SIM-POST-0010": {
+                "narrative": "withdrawal_panic",
+                "coordination_group": "CL-002"
+            },
+            "SIM-POST-0011": {
+                "narrative": "withdrawal_panic",
+                "coordination_group": "CL-002"
+            },
+            "SIM-POST-0012": {
+                "narrative": "withdrawal_panic",
+                "coordination_group": "CL-002"
+            },
+            "SIM-POST-0013": {
+                "narrative": "withdrawal_panic",
+                "coordination_group": "CL-002"
+            },
+            "SIM-POST-0014": {
+                "narrative": "withdrawal_panic",
+                "coordination_group": "CL-002"
+            },
+            "SIM-POST-0015": {
+                "narrative": "withdrawal_panic",
+                "coordination_group": "CL-002"
+            },
+            "SIM-POST-0016": {
+                "narrative": "withdrawal_panic",
+                "coordination_group": "CL-002"
+            },
+            "SIM-POST-0017": {
+                "narrative": "service_disruption",
+                "coordination_group": "CL-003"
+            },
+            "SIM-POST-0018": {
+                "narrative": "service_disruption",
+                "coordination_group": "CL-003"
+            },
+            "SIM-POST-0019": {
+                "narrative": "service_disruption",
+                "coordination_group": "CL-003"
+            },
+            "SIM-POST-0020": {
+                "narrative": "service_disruption",
+                "coordination_group": "CL-003"
+            },
+            "SIM-POST-0021": {
+                "narrative": "service_disruption",
+                "coordination_group": "CL-003"
+            },
+            "SIM-POST-0022": {
+                "narrative": "service_disruption",
+                "coordination_group": "CL-003"
+            },
+            "SIM-POST-0023": {
+                "narrative": "service_disruption",
+                "coordination_group": "CL-003"
+            },
+            "SIM-POST-0024": {
+                "narrative": "service_disruption",
+                "coordination_group": "CL-003"
+            },
+            "SIM-POST-0025": {
+                "narrative": "customer_support",
+                "coordination_group": "CL-004"
+            },
+            "SIM-POST-0026": {
+                "narrative": "customer_support",
+                "coordination_group": "CL-004"
+            },
+            "SIM-POST-0027": {
+                "narrative": "customer_support",
+                "coordination_group": "CL-004"
+            },
+            "SIM-POST-0028": {
+                "narrative": "customer_support",
+                "coordination_group": "CL-004"
+            },
+            "SIM-POST-0029": {
+                "narrative": "customer_support",
+                "coordination_group": "CL-004"
+            },
+            "SIM-POST-0030": {
+                "narrative": "customer_support",
+                "coordination_group": "CL-004"
+            },
+            "SIM-POST-0031": {
+                "narrative": "customer_support",
+                "coordination_group": "CL-004"
+            },
+            "SIM-POST-0032": {
+                "narrative": "customer_support",
+                "coordination_group": "CL-004"
+            },
+            "SIM-POST-0033": {
+                "narrative": "customer_support",
+                "coordination_group": null
+            },
+            "SIM-POST-0034": {
+                "narrative": "customer_support",
+                "coordination_group": null
+            },
+            "SIM-POST-0035": {
+                "narrative": "service_disruption",
+                "coordination_group": null
+            },
+            "SIM-POST-0036": {
+                "narrative": "customer_support",
+                "coordination_group": null
+            },
+            "SIM-POST-0037": {
+                "narrative": "financial_instability",
+                "coordination_group": null
+            },
+            "SIM-POST-0038": {
+                "narrative": "customer_support",
+                "coordination_group": null
+            },
+            "SIM-POST-0039": {
+                "narrative": "financial_instability",
+                "coordination_group": null
+            },
+            "SIM-POST-0040": {
+                "narrative": "customer_support",
+                "coordination_group": null
+            },
+            "SIM-POST-0041": {
+                "narrative": "financial_instability",
+                "coordination_group": null
+            },
+            "SIM-POST-0042": {
+                "narrative": "withdrawal_panic",
+                "coordination_group": null
+            },
+            "SIM-POST-0043": {
+                "narrative": "customer_support",
+                "coordination_group": null
+            },
+            "SIM-POST-0044": {
+                "narrative": "financial_instability",
+                "coordination_group": null
+            },
+            "SIM-POST-0045": {
+                "narrative": "withdrawal_panic",
+                "coordination_group": null
+            },
+            "SIM-POST-0046": {
+                "narrative": "financial_instability",
+                "coordination_group": null
+            },
+            "SIM-POST-0047": {
+                "narrative": "withdrawal_panic",
+                "coordination_group": null
+            },
+            "SIM-POST-0048": {
+                "narrative": "service_disruption",
+                "coordination_group": null
+            },
+            "SIM-POST-0049": {
+                "narrative": "service_disruption",
+                "coordination_group": null
+            },
+            "SIM-POST-0050": {
+                "narrative": "service_disruption",
+                "coordination_group": null
+            },
+            "SIM-POST-0051": {
+                "narrative": "customer_support",
+                "coordination_group": null
+            },
+            "SIM-POST-0052": {
+                "narrative": "financial_instability",
+                "coordination_group": null
+            },
+            "SIM-POST-0053": {
+                "narrative": "customer_support",
+                "coordination_group": null
+            },
+            "SIM-POST-0054": {
+                "narrative": "service_disruption",
+                "coordination_group": null
+            },
+            "SIM-POST-0055": {
+                "narrative": "service_disruption",
+                "coordination_group": null
+            },
+            "SIM-POST-0056": {
+                "narrative": "withdrawal_panic",
+                "coordination_group": null
+            },
+            "SIM-POST-0057": {
+                "narrative": "service_disruption",
+                "coordination_group": null
+            },
+            "SIM-POST-0058": {
+                "narrative": "customer_support",
+                "coordination_group": null
+            },
+            "SIM-POST-0059": {
+                "narrative": "withdrawal_panic",
+                "coordination_group": null
+            },
+            "SIM-POST-0060": {
+                "narrative": "service_disruption",
+                "coordination_group": null
+            },
+            "SIM-POST-0061": {
+                "narrative": "service_disruption",
+                "coordination_group": null
+            },
+            "SIM-POST-0062": {
+                "narrative": "financial_instability",
+                "coordination_group": null
+            },
+            "SIM-POST-0063": {
+                "narrative": "withdrawal_panic",
+                "coordination_group": null
+            },
+            "SIM-POST-0064": {
+                "narrative": "service_disruption",
+                "coordination_group": null
+            },
+            "SIM-POST-0065": {
+                "narrative": "withdrawal_panic",
+                "coordination_group": null
+            },
+            "SIM-POST-0066": {
+                "narrative": "customer_support",
+                "coordination_group": null
+            },
+            "SIM-POST-0067": {
+                "narrative": "service_disruption",
+                "coordination_group": null
+            },
+            "SIM-POST-0068": {
+                "narrative": "withdrawal_panic",
+                "coordination_group": null
+            },
+            "SIM-POST-0069": {
+                "narrative": "service_disruption",
+                "coordination_group": null
+            },
+            "SIM-POST-0070": {
+                "narrative": "financial_instability",
+                "coordination_group": null
+            },
+            "SIM-POST-0071": {
+                "narrative": "customer_support",
+                "coordination_group": null
+            },
+            "SIM-POST-0072": {
+                "narrative": "withdrawal_panic",
+                "coordination_group": null
+            },
+            "SIM-POST-0073": {
+                "narrative": "customer_support",
+                "coordination_group": null
+            },
+            "SIM-POST-0074": {
+                "narrative": "customer_support",
+                "coordination_group": null
+            },
+            "SIM-POST-0075": {
+                "narrative": "service_disruption",
+                "coordination_group": null
+            },
+            "SIM-POST-0076": {
+                "narrative": "service_disruption",
+                "coordination_group": null
+            },
+            "SIM-POST-0077": {
+                "narrative": "withdrawal_panic",
+                "coordination_group": null
+            },
+            "SIM-POST-0078": {
+                "narrative": "service_disruption",
+                "coordination_group": null
+            },
+            "SIM-POST-0079": {
+                "narrative": "financial_instability",
+                "coordination_group": null
+            },
+            "SIM-POST-0080": {
+                "narrative": "withdrawal_panic",
+                "coordination_group": null
+            },
+            "SIM-POST-0081": {
+                "narrative": "service_disruption",
+                "coordination_group": null
+            },
+            "SIM-POST-0082": {
+                "narrative": "customer_support",
+                "coordination_group": null
+            },
+            "SIM-POST-0083": {
+                "narrative": "financial_instability",
+                "coordination_group": null
+            },
+            "SIM-POST-0084": {
+                "narrative": "customer_support",
+                "coordination_group": null
+            },
+            "SIM-POST-0085": {
+                "narrative": "financial_instability",
+                "coordination_group": null
+            },
+            "SIM-POST-0086": {
+                "narrative": "withdrawal_panic",
+                "coordination_group": null
+            },
+            "SIM-POST-0087": {
+                "narrative": "withdrawal_panic",
+                "coordination_group": null
+            },
+            "SIM-POST-0088": {
+                "narrative": "service_disruption",
+                "coordination_group": null
+            },
+            "SIM-POST-0089": {
+                "narrative": "withdrawal_panic",
+                "coordination_group": null
+            },
+            "SIM-POST-0090": {
+                "narrative": "financial_instability",
+                "coordination_group": null
+            },
+            "SIM-POST-0091": {
+                "narrative": "service_disruption",
+                "coordination_group": null
+            },
+            "SIM-POST-0092": {
+                "narrative": "customer_support",
+                "coordination_group": null
+            },
+            "SIM-POST-0093": {
+                "narrative": "customer_support",
+                "coordination_group": null
+            },
+            "SIM-POST-0094": {
+                "narrative": "withdrawal_panic",
+                "coordination_group": null
+            },
+            "SIM-POST-0095": {
+                "narrative": "customer_support",
+                "coordination_group": null
+            },
+            "SIM-POST-0096": {
+                "narrative": "service_disruption",
+                "coordination_group": null
+            },
+            "SIM-POST-0097": {
+                "narrative": "withdrawal_panic",
+                "coordination_group": null
+            },
+            "SIM-POST-0098": {
+                "narrative": "customer_support",
+                "coordination_group": null
+            },
+            "SIM-POST-0099": {
+                "narrative": "customer_support",
+                "coordination_group": null
+            },
+            "SIM-POST-0100": {
+                "narrative": "service_disruption",
+                "coordination_group": null
+            },
+            "SIM-POST-0101": {
+                "narrative": "service_disruption",
+                "coordination_group": null
+            },
+            "SIM-POST-0102": {
+                "narrative": "withdrawal_panic",
+                "coordination_group": null
+            },
+            "SIM-POST-0103": {
+                "narrative": "service_disruption",
+                "coordination_group": null
+            },
+            "SIM-POST-0104": {
+                "narrative": "financial_instability",
+                "coordination_group": null
+            },
+            "SIM-POST-0105": {
+                "narrative": "customer_support",
+                "coordination_group": null
+            },
+            "SIM-POST-0106": {
+                "narrative": "service_disruption",
+                "coordination_group": null
+            },
+            "SIM-POST-0107": {
+                "narrative": "customer_support",
+                "coordination_group": null
+            },
+            "SIM-POST-0108": {
+                "narrative": "withdrawal_panic",
+                "coordination_group": null
+            },
+            "SIM-POST-0109": {
+                "narrative": "customer_support",
+                "coordination_group": null
+            },
+            "SIM-POST-0110": {
+                "narrative": "financial_instability",
+                "coordination_group": null
+            },
+            "SIM-POST-0111": {
+                "narrative": "withdrawal_panic",
+                "coordination_group": null
+            },
+            "SIM-POST-0112": {
+                "narrative": "customer_support",
+                "coordination_group": null
+            },
+            "SIM-POST-0113": {
+                "narrative": "withdrawal_panic",
+                "coordination_group": null
+            },
+            "SIM-POST-0114": {
+                "narrative": "service_disruption",
+                "coordination_group": null
+            },
+            "SIM-POST-0115": {
+                "narrative": "customer_support",
+                "coordination_group": null
+            },
+            "SIM-POST-0116": {
+                "narrative": "customer_support",
+                "coordination_group": null
+            },
+            "SIM-POST-0117": {
+                "narrative": "service_disruption",
+                "coordination_group": null
+            },
+            "SIM-POST-0118": {
+                "narrative": "service_disruption",
+                "coordination_group": null
+            },
+            "SIM-POST-0119": {
+                "narrative": "customer_support",
+                "coordination_group": null
+            },
+            "SIM-POST-0120": {
+                "narrative": "financial_instability",
+                "coordination_group": null
+            },
+            "SIM-POST-0121": {
+                "narrative": "financial_instability",
+                "coordination_group": null
+            },
+            "SIM-POST-0122": {
+                "narrative": "financial_instability",
+                "coordination_group": null
+            },
+            "SIM-POST-0123": {
+                "narrative": "customer_support",
+                "coordination_group": null
+            },
+            "SIM-POST-0124": {
+                "narrative": "customer_support",
+                "coordination_group": null
+            },
+            "SIM-POST-0125": {
+                "narrative": "financial_instability",
+                "coordination_group": null
+            },
+            "SIM-POST-0126": {
+                "narrative": "customer_support",
+                "coordination_group": null
+            },
+            "SIM-POST-0127": {
+                "narrative": "withdrawal_panic",
+                "coordination_group": null
+            },
+            "SIM-POST-0128": {
+                "narrative": "financial_instability",
+                "coordination_group": null
+            },
+            "SIM-POST-0129": {
+                "narrative": "service_disruption",
+                "coordination_group": null
+            },
+            "SIM-POST-0130": {
+                "narrative": "customer_support",
+                "coordination_group": null
+            },
+            "SIM-POST-0131": {
+                "narrative": "withdrawal_panic",
+                "coordination_group": null
+            },
+            "SIM-POST-0132": {
+                "narrative": "withdrawal_panic",
+                "coordination_group": null
+            },
+            "SIM-POST-0133": {
+                "narrative": "customer_support",
+                "coordination_group": null
+            },
+            "SIM-POST-0134": {
+                "narrative": "withdrawal_panic",
+                "coordination_group": null
+            },
+            "SIM-POST-0135": {
+                "narrative": "service_disruption",
+                "coordination_group": null
+            },
+            "SIM-POST-0136": {
+                "narrative": "financial_instability",
+                "coordination_group": null
+            },
+            "SIM-POST-0137": {
+                "narrative": "financial_instability",
+                "coordination_group": null
+            },
+            "SIM-POST-0138": {
+                "narrative": "financial_instability",
+                "coordination_group": null
+            },
+            "SIM-POST-0139": {
+                "narrative": "customer_support",
+                "coordination_group": null
+            },
+            "SIM-POST-0140": {
+                "narrative": "withdrawal_panic",
+                "coordination_group": null
+            },
+            "SIM-POST-0141": {
+                "narrative": "customer_support",
+                "coordination_group": null
+            },
+            "SIM-POST-0142": {
+                "narrative": "service_disruption",
+                "coordination_group": null
+            },
+            "SIM-POST-0143": {
+                "narrative": "financial_instability",
+                "coordination_group": null
+            },
+            "SIM-POST-0144": {
+                "narrative": "financial_instability",
+                "coordination_group": null
+            },
+            "SIM-POST-0145": {
+                "narrative": "withdrawal_panic",
+                "coordination_group": null
+            },
+            "SIM-POST-0146": {
+                "narrative": "financial_instability",
+                "coordination_group": null
+            },
+            "SIM-POST-0147": {
+                "narrative": "service_disruption",
+                "coordination_group": null
+            },
+            "SIM-POST-0148": {
+                "narrative": "service_disruption",
+                "coordination_group": null
+            },
+            "SIM-POST-0149": {
+                "narrative": "customer_support",
+                "coordination_group": null
+            },
+            "SIM-POST-0150": {
+                "narrative": "financial_instability",
+                "coordination_group": null
+            },
+            "SIM-POST-0151": {
+                "narrative": "service_disruption",
+                "coordination_group": null
+            },
+            "SIM-POST-0152": {
+                "narrative": "service_disruption",
+                "coordination_group": null
+            },
+            "SIM-POST-0153": {
+                "narrative": "withdrawal_panic",
+                "coordination_group": null
+            },
+            "SIM-POST-0154": {
+                "narrative": "withdrawal_panic",
+                "coordination_group": null
+            },
+            "SIM-POST-0155": {
+                "narrative": "withdrawal_panic",
+                "coordination_group": null
+            },
+            "SIM-POST-0156": {
+                "narrative": "service_disruption",
+                "coordination_group": null
+            },
+            "SIM-POST-0157": {
+                "narrative": "service_disruption",
+                "coordination_group": null
+            },
+            "SIM-POST-0158": {
+                "narrative": "withdrawal_panic",
+                "coordination_group": null
+            },
+            "SIM-POST-0159": {
+                "narrative": "withdrawal_panic",
+                "coordination_group": null
+            },
+            "SIM-POST-0160": {
+                "narrative": "withdrawal_panic",
+                "coordination_group": null
+            },
+            "SIM-POST-0161": {
+                "narrative": "withdrawal_panic",
+                "coordination_group": null
+            },
+            "SIM-POST-0162": {
+                "narrative": "service_disruption",
+                "coordination_group": null
+            },
+            "SIM-POST-0163": {
+                "narrative": "financial_instability",
+                "coordination_group": null
+            },
+            "SIM-POST-0164": {
+                "narrative": "financial_instability",
+                "coordination_group": null
+            },
+            "SIM-POST-0165": {
+                "narrative": "customer_support",
+                "coordination_group": null
+            },
+            "SIM-POST-0166": {
+                "narrative": "customer_support",
+                "coordination_group": null
+            },
+            "SIM-POST-0167": {
+                "narrative": "service_disruption",
+                "coordination_group": null
+            },
+            "SIM-POST-0168": {
+                "narrative": "customer_support",
+                "coordination_group": null
+            },
+            "SIM-POST-0169": {
+                "narrative": "customer_support",
+                "coordination_group": null
+            },
+            "SIM-POST-0170": {
+                "narrative": "service_disruption",
+                "coordination_group": null
+            },
+            "SIM-POST-0171": {
+                "narrative": "financial_instability",
+                "coordination_group": null
+            },
+            "SIM-POST-0172": {
+                "narrative": "financial_instability",
+                "coordination_group": null
+            },
+            "SIM-POST-0173": {
+                "narrative": "service_disruption",
+                "coordination_group": null
+            },
+            "SIM-POST-0174": {
+                "narrative": "withdrawal_panic",
+                "coordination_group": null
+            },
+            "SIM-POST-0175": {
+                "narrative": "withdrawal_panic",
+                "coordination_group": null
+            },
+            "SIM-POST-0176": {
+                "narrative": "service_disruption",
+                "coordination_group": null
+            },
+            "SIM-POST-0177": {
+                "narrative": "financial_instability",
+                "coordination_group": null
+            },
+            "SIM-POST-0178": {
+                "narrative": "financial_instability",
+                "coordination_group": null
+            },
+            "SIM-POST-0179": {
+                "narrative": "withdrawal_panic",
+                "coordination_group": null
+            },
+            "SIM-POST-0180": {
+                "narrative": "withdrawal_panic",
+                "coordination_group": null
+            },
+            "SIM-POST-0181": {
+                "narrative": "customer_support",
+                "coordination_group": null
+            },
+            "SIM-POST-0182": {
+                "narrative": "customer_support",
+                "coordination_group": null
+            },
+            "SIM-POST-0183": {
+                "narrative": "service_disruption",
+                "coordination_group": null
+            },
+            "SIM-POST-0184": {
+                "narrative": "service_disruption",
+                "coordination_group": null
+            },
+            "SIM-POST-0185": {
+                "narrative": "financial_instability",
+                "coordination_group": null
+            },
+            "SIM-POST-0186": {
+                "narrative": "service_disruption",
+                "coordination_group": null
+            },
+            "SIM-POST-0187": {
+                "narrative": "customer_support",
+                "coordination_group": null
+            },
+            "SIM-POST-0188": {
+                "narrative": "service_disruption",
+                "coordination_group": null
+            },
+            "SIM-POST-0189": {
+                "narrative": "financial_instability",
+                "coordination_group": null
+            },
+            "SIM-POST-0190": {
+                "narrative": "financial_instability",
+                "coordination_group": null
+            },
+            "SIM-POST-0191": {
+                "narrative": "financial_instability",
+                "coordination_group": null
+            },
+            "SIM-POST-0192": {
+                "narrative": "withdrawal_panic",
+                "coordination_group": null
+            },
+            "SIM-POST-0193": {
+                "narrative": "withdrawal_panic",
+                "coordination_group": null
+            },
+            "SIM-POST-0194": {
+                "narrative": "service_disruption",
+                "coordination_group": null
+            },
+            "SIM-POST-0195": {
+                "narrative": "service_disruption",
+                "coordination_group": null
+            },
+            "SIM-POST-0196": {
+                "narrative": "financial_instability",
+                "coordination_group": null
+            },
+            "SIM-POST-0197": {
+                "narrative": "customer_support",
+                "coordination_group": null
+            },
+            "SIM-POST-0198": {
+                "narrative": "withdrawal_panic",
+                "coordination_group": null
+            },
+            "SIM-POST-0199": {
+                "narrative": "service_disruption",
+                "coordination_group": null
+            },
+            "SIM-POST-0200": {
+                "narrative": "customer_support",
+                "coordination_group": null
+            }
+        },
+        "account_labels": {
+            "95": "ORGANIC",
+            "109": "ORGANIC",
+            "97": "ORGANIC",
+            "102": "ORGANIC",
+            "121": "ORGANIC",
+            "114": "ORGANIC",
+            "110": "ORGANIC",
+            "94": "ORGANIC",
+            "90": "ORGANIC",
+            "92": "ORGANIC",
+            "117": "ORGANIC",
+            "124": "ORGANIC",
+            "111": "ORGANIC",
+            "113": "ORGANIC",
+            "119": "ORGANIC",
+            "105": "ORGANIC",
+            "88": "ORGANIC",
+            "96": "ORGANIC",
+            "116": "ORGANIC",
+            "115": "ORGANIC",
+            "98": "ORGANIC",
+            "123": "ORGANIC",
+            "122": "ORGANIC",
+            "67": "CL-001",
+            "68": "CL-001",
+            "69": "CL-001",
+            "70": "CL-001",
+            "71": "CL-001",
+            "104": "ORGANIC",
+            "120": "ORGANIC",
+            "89": "ORGANIC",
+            "87": "ORGANIC",
+            "99": "ORGANIC",
+            "108": "ORGANIC",
+            "101": "ORGANIC",
+            "112": "ORGANIC",
+            "93": "ORGANIC",
+            "118": "ORGANIC",
+            "100": "ORGANIC",
+            "91": "ORGANIC",
+            "72": "CL-002",
+            "73": "CL-002",
+            "74": "CL-002",
+            "75": "CL-002",
+            "82": "CL-004",
+            "76": "CL-002",
+            "83": "CL-004",
+            "84": "CL-004",
+            "85": "CL-004",
+            "86": "CL-004",
+            "107": "ORGANIC",
+            "106": "ORGANIC",
+            "77": "CL-003",
+            "78": "CL-003",
+            "79": "CL-003",
+            "80": "CL-003",
+            "81": "CL-003",
+            "103": "ORGANIC"
+        }
+    },
+    "visual_ground_truth": {
+        "account_visual_sources": {
+            "67": "COORD_SHARED_CL-001",
+            "68": "COORD_SHARED_CL-001",
+            "69": "CROSS_LABEL_SHARED_01",
+            "70": "UNIQUE_ACCOUNT_4",
+            "71": "UNIQUE_ACCOUNT_5",
+            "72": "COORD_SHARED_CL-002",
+            "73": "COORD_SHARED_CL-002",
+            "74": "UNIQUE_ACCOUNT_8",
+            "75": "UNIQUE_ACCOUNT_9",
+            "76": "UNIQUE_ACCOUNT_10",
+            "77": "COORD_SHARED_CL-003",
+            "78": "COORD_SHARED_CL-003",
+            "79": "UNIQUE_ACCOUNT_13",
+            "80": "UNIQUE_ACCOUNT_14",
+            "81": "UNIQUE_ACCOUNT_15",
+            "82": "COORD_SHARED_CL-004",
+            "83": "COORD_SHARED_CL-004",
+            "84": "UNIQUE_ACCOUNT_18",
+            "85": "UNIQUE_ACCOUNT_19",
+            "86": "UNIQUE_ACCOUNT_20",
+            "87": "ORGANIC_SHARED_1",
+            "88": "ORGANIC_SHARED_1",
+            "89": "ORGANIC_SHARED_2",
+            "90": "ORGANIC_SHARED_2",
+            "91": "ORGANIC_SHARED_3",
+            "92": "ORGANIC_SHARED_3",
+            "93": "CROSS_LABEL_SHARED_01",
+            "94": "UNIQUE_ACCOUNT_28",
+            "95": "UNIQUE_ACCOUNT_29",
+            "96": "UNIQUE_ACCOUNT_30",
+            "97": "UNIQUE_ACCOUNT_31",
+            "98": "UNIQUE_ACCOUNT_32",
+            "99": "UNIQUE_ACCOUNT_34",
+            "100": "UNIQUE_ACCOUNT_35",
+            "101": "UNIQUE_ACCOUNT_36",
+            "102": "UNIQUE_ACCOUNT_37",
+            "103": "UNIQUE_ACCOUNT_38",
+            "104": "UNIQUE_ACCOUNT_39",
+            "105": "UNIQUE_ACCOUNT_40",
+            "106": "UNIQUE_ACCOUNT_41",
+            "107": "UNIQUE_ACCOUNT_42",
+            "108": "UNIQUE_ACCOUNT_43",
+            "109": "UNIQUE_ACCOUNT_44",
+            "110": "UNIQUE_ACCOUNT_45",
+            "111": "UNIQUE_ACCOUNT_46",
+            "112": "UNIQUE_ACCOUNT_47",
+            "113": "UNIQUE_ACCOUNT_48",
+            "114": "UNIQUE_ACCOUNT_49",
+            "115": "UNIQUE_ACCOUNT_51",
+            "116": "UNIQUE_ACCOUNT_52",
+            "117": "UNIQUE_ACCOUNT_53",
+            "118": "UNIQUE_ACCOUNT_54",
+            "119": "UNIQUE_ACCOUNT_55",
+            "120": "UNIQUE_ACCOUNT_56",
+            "121": "UNIQUE_ACCOUNT_57",
+            "122": "UNIQUE_ACCOUNT_58",
+            "123": "UNIQUE_ACCOUNT_59",
+            "124": "UNIQUE_ACCOUNT_60"
+        },
+        "expected_visual_pairs": [
+            {
+                "account_a": 67,
+                "account_b": 68,
+                "visual_source": "COORD_SHARED_CL-001"
+            },
+            {
+                "account_a": 69,
+                "account_b": 93,
+                "visual_source": "CROSS_LABEL_SHARED_01"
+            },
+            {
+                "account_a": 72,
+                "account_b": 73,
+                "visual_source": "COORD_SHARED_CL-002"
+            },
+            {
+                "account_a": 77,
+                "account_b": 78,
+                "visual_source": "COORD_SHARED_CL-003"
+            },
+            {
+                "account_a": 82,
+                "account_b": 83,
+                "visual_source": "COORD_SHARED_CL-004"
+            },
+            {
+                "account_a": 87,
+                "account_b": 88,
+                "visual_source": "ORGANIC_SHARED_1"
+            },
+            {
+                "account_a": 89,
+                "account_b": 90,
+                "visual_source": "ORGANIC_SHARED_2"
+            },
+            {
+                "account_a": 91,
+                "account_b": 92,
+                "visual_source": "ORGANIC_SHARED_3"
+            }
+        ]
+    }
+}

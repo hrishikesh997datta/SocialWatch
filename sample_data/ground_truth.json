@@ -1,0 +1,2402 @@
+{
+  "SIM-X-53a536662d8baa7b": {
+    "platform": "x",
+    "narrative": "data_breach_claim",
+    "coordination_group": "X-CL-001",
+    "account_id": "SIM-X-ACCOUNT-001"
+  },
+  "SIM-X-e5752bebe6c3e338": {
+    "platform": "x",
+    "narrative": "data_breach_claim",
+    "coordination_group": "X-CL-001",
+    "account_id": "SIM-X-ACCOUNT-002"
+  },
+  "SIM-X-2a817eb492570f6e": {
+    "platform": "x",
+    "narrative": "data_breach_claim",
+    "coordination_group": "X-CL-001",
+    "account_id": "SIM-X-ACCOUNT-003"
+  },
+  "SIM-X-56bd1ec12327a870": {
+    "platform": "x",
+    "narrative": "data_breach_claim",
+    "coordination_group": "X-CL-001",
+    "account_id": "SIM-X-ACCOUNT-001"
+  },
+  "SIM-X-be2b3d47e61594ff": {
+    "platform": "x",
+    "narrative": "data_breach_claim",
+    "coordination_group": "X-CL-001",
+    "account_id": "SIM-X-ACCOUNT-002"
+  },
+  "SIM-X-47473682f6bc9f35": {
+    "platform": "x",
+    "narrative": "data_breach_claim",
+    "coordination_group": "X-CL-001",
+    "account_id": "SIM-X-ACCOUNT-003"
+  },
+  "SIM-X-e432c6184c4931f8": {
+    "platform": "x",
+    "narrative": "data_breach_claim",
+    "coordination_group": "X-CL-001",
+    "account_id": "SIM-X-ACCOUNT-001"
+  },
+  "SIM-X-d9c9d3fbf84115df": {
+    "platform": "x",
+    "narrative": "data_breach_claim",
+    "coordination_group": "X-CL-001",
+    "account_id": "SIM-X-ACCOUNT-002"
+  },
+  "SIM-X-5d9c8f2ddf0159e4": {
+    "platform": "x",
+    "narrative": "data_breach_claim",
+    "coordination_group": "X-CL-001",
+    "account_id": "SIM-X-ACCOUNT-003"
+  },
+  "SIM-X-0a845b69f44e33f0": {
+    "platform": "x",
+    "narrative": "data_breach_claim",
+    "coordination_group": "X-CL-001",
+    "account_id": "SIM-X-ACCOUNT-001"
+  },
+  "SIM-X-84690785d7533e37": {
+    "platform": "x",
+    "narrative": "data_breach_claim",
+    "coordination_group": "X-CL-001",
+    "account_id": "SIM-X-ACCOUNT-002"
+  },
+  "SIM-X-0c60c4eac50b1acc": {
+    "platform": "x",
+    "narrative": "data_breach_claim",
+    "coordination_group": "X-CL-001",
+    "account_id": "SIM-X-ACCOUNT-003"
+  },
+  "SIM-X-5903edac1de2c45c": {
+    "platform": "x",
+    "narrative": "data_breach_claim",
+    "coordination_group": "X-CL-001",
+    "account_id": "SIM-X-ACCOUNT-001"
+  },
+  "SIM-X-d5c5aa419aecc73a": {
+    "platform": "x",
+    "narrative": "data_breach_claim",
+    "coordination_group": "X-CL-001",
+    "account_id": "SIM-X-ACCOUNT-002"
+  },
+  "SIM-X-30ef6e5e8a6b9f87": {
+    "platform": "x",
+    "narrative": "data_breach_claim",
+    "coordination_group": "X-CL-001",
+    "account_id": "SIM-X-ACCOUNT-003"
+  },
+  "SIM-X-b6e05153921e91c9": {
+    "platform": "x",
+    "narrative": "data_breach_claim",
+    "coordination_group": "X-CL-001",
+    "account_id": "SIM-X-ACCOUNT-001"
+  },
+  "SIM-X-9b19d4169f4d5b0d": {
+    "platform": "x",
+    "narrative": "data_breach_claim",
+    "coordination_group": "X-CL-001",
+    "account_id": "SIM-X-ACCOUNT-002"
+  },
+  "SIM-X-e0be83e6413eacec": {
+    "platform": "x",
+    "narrative": "data_breach_claim",
+    "coordination_group": "X-CL-001",
+    "account_id": "SIM-X-ACCOUNT-003"
+  },
+  "SIM-X-534d8a6adf284227": {
+    "platform": "x",
+    "narrative": "data_breach_claim",
+    "coordination_group": "X-CL-001",
+    "account_id": "SIM-X-ACCOUNT-001"
+  },
+  "SIM-X-b6a8d6638b5a6a8c": {
+    "platform": "x",
+    "narrative": "data_breach_claim",
+    "coordination_group": "X-CL-001",
+    "account_id": "SIM-X-ACCOUNT-002"
+  },
+  "SIM-X-465a9eaf09e91a32": {
+    "platform": "x",
+    "narrative": "customer_data_leak",
+    "coordination_group": "X-CL-002",
+    "account_id": "SIM-X-ACCOUNT-004"
+  },
+  "SIM-X-bdaf1a12b44e0c87": {
+    "platform": "x",
+    "narrative": "customer_data_leak",
+    "coordination_group": "X-CL-002",
+    "account_id": "SIM-X-ACCOUNT-005"
+  },
+  "SIM-X-d4b23eda96e7c36a": {
+    "platform": "x",
+    "narrative": "customer_data_leak",
+    "coordination_group": "X-CL-002",
+    "account_id": "SIM-X-ACCOUNT-006"
+  },
+  "SIM-X-e911b6653d1cb420": {
+    "platform": "x",
+    "narrative": "customer_data_leak",
+    "coordination_group": "X-CL-002",
+    "account_id": "SIM-X-ACCOUNT-004"
+  },
+  "SIM-X-331125714e54f755": {
+    "platform": "x",
+    "narrative": "customer_data_leak",
+    "coordination_group": "X-CL-002",
+    "account_id": "SIM-X-ACCOUNT-005"
+  },
+  "SIM-X-89a2718da065059a": {
+    "platform": "x",
+    "narrative": "customer_data_leak",
+    "coordination_group": "X-CL-002",
+    "account_id": "SIM-X-ACCOUNT-006"
+  },
+  "SIM-X-404d28d8a45a85b2": {
+    "platform": "x",
+    "narrative": "customer_data_leak",
+    "coordination_group": "X-CL-002",
+    "account_id": "SIM-X-ACCOUNT-004"
+  },
+  "SIM-X-ae3d7577105bd3e2": {
+    "platform": "x",
+    "narrative": "customer_data_leak",
+    "coordination_group": "X-CL-002",
+    "account_id": "SIM-X-ACCOUNT-005"
+  },
+  "SIM-X-e1df2449f26566bd": {
+    "platform": "x",
+    "narrative": "customer_data_leak",
+    "coordination_group": "X-CL-002",
+    "account_id": "SIM-X-ACCOUNT-006"
+  },
+  "SIM-X-8a972babe5b14539": {
+    "platform": "x",
+    "narrative": "customer_data_leak",
+    "coordination_group": "X-CL-002",
+    "account_id": "SIM-X-ACCOUNT-004"
+  },
+  "SIM-X-3fa0d19a1b34bde6": {
+    "platform": "x",
+    "narrative": "customer_data_leak",
+    "coordination_group": "X-CL-002",
+    "account_id": "SIM-X-ACCOUNT-005"
+  },
+  "SIM-X-40927e0ead3903a0": {
+    "platform": "x",
+    "narrative": "customer_data_leak",
+    "coordination_group": "X-CL-002",
+    "account_id": "SIM-X-ACCOUNT-006"
+  },
+  "SIM-X-7398f399f7b33b0f": {
+    "platform": "x",
+    "narrative": "customer_data_leak",
+    "coordination_group": "X-CL-002",
+    "account_id": "SIM-X-ACCOUNT-004"
+  },
+  "SIM-X-58145f36568ed404": {
+    "platform": "x",
+    "narrative": "customer_data_leak",
+    "coordination_group": "X-CL-002",
+    "account_id": "SIM-X-ACCOUNT-005"
+  },
+  "SIM-X-bea34d464f7ca7ee": {
+    "platform": "x",
+    "narrative": "customer_data_leak",
+    "coordination_group": "X-CL-002",
+    "account_id": "SIM-X-ACCOUNT-006"
+  },
+  "SIM-X-9e5842281a5f0e8b": {
+    "platform": "x",
+    "narrative": "customer_data_leak",
+    "coordination_group": "X-CL-002",
+    "account_id": "SIM-X-ACCOUNT-004"
+  },
+  "SIM-X-28a3fa9069d0fc61": {
+    "platform": "x",
+    "narrative": "customer_data_leak",
+    "coordination_group": "X-CL-002",
+    "account_id": "SIM-X-ACCOUNT-005"
+  },
+  "SIM-X-d3b03a27eaa643ac": {
+    "platform": "x",
+    "narrative": "customer_data_leak",
+    "coordination_group": "X-CL-002",
+    "account_id": "SIM-X-ACCOUNT-006"
+  },
+  "SIM-X-9509631b097a0a74": {
+    "platform": "x",
+    "narrative": "customer_data_leak",
+    "coordination_group": "X-CL-002",
+    "account_id": "SIM-X-ACCOUNT-004"
+  },
+  "SIM-X-9caca9984e9385c5": {
+    "platform": "x",
+    "narrative": "customer_data_leak",
+    "coordination_group": "X-CL-002",
+    "account_id": "SIM-X-ACCOUNT-005"
+  },
+  "SIM-X-e3f4f9826e156950": {
+    "platform": "x",
+    "narrative": "credential_compromise",
+    "coordination_group": "X-CL-003",
+    "account_id": "SIM-X-ACCOUNT-007"
+  },
+  "SIM-X-2fe3496ba2460087": {
+    "platform": "x",
+    "narrative": "credential_compromise",
+    "coordination_group": "X-CL-003",
+    "account_id": "SIM-X-ACCOUNT-008"
+  },
+  "SIM-X-5ae071c680e50218": {
+    "platform": "x",
+    "narrative": "credential_compromise",
+    "coordination_group": "X-CL-003",
+    "account_id": "SIM-X-ACCOUNT-009"
+  },
+  "SIM-X-64487a67dfe1168f": {
+    "platform": "x",
+    "narrative": "credential_compromise",
+    "coordination_group": "X-CL-003",
+    "account_id": "SIM-X-ACCOUNT-007"
+  },
+  "SIM-X-a9fe513249c08690": {
+    "platform": "x",
+    "narrative": "credential_compromise",
+    "coordination_group": "X-CL-003",
+    "account_id": "SIM-X-ACCOUNT-008"
+  },
+  "SIM-X-7ddb865dc645c433": {
+    "platform": "x",
+    "narrative": "credential_compromise",
+    "coordination_group": "X-CL-003",
+    "account_id": "SIM-X-ACCOUNT-009"
+  },
+  "SIM-X-869cbc8cca289666": {
+    "platform": "x",
+    "narrative": "credential_compromise",
+    "coordination_group": "X-CL-003",
+    "account_id": "SIM-X-ACCOUNT-007"
+  },
+  "SIM-X-b62bcc1ad82e9fd7": {
+    "platform": "x",
+    "narrative": "credential_compromise",
+    "coordination_group": "X-CL-003",
+    "account_id": "SIM-X-ACCOUNT-008"
+  },
+  "SIM-X-18bc3d7d154bd1ac": {
+    "platform": "x",
+    "narrative": "credential_compromise",
+    "coordination_group": "X-CL-003",
+    "account_id": "SIM-X-ACCOUNT-009"
+  },
+  "SIM-X-2f731ae4eb91a5a1": {
+    "platform": "x",
+    "narrative": "credential_compromise",
+    "coordination_group": "X-CL-003",
+    "account_id": "SIM-X-ACCOUNT-007"
+  },
+  "SIM-X-a43117abcb07ca48": {
+    "platform": "x",
+    "narrative": "credential_compromise",
+    "coordination_group": "X-CL-003",
+    "account_id": "SIM-X-ACCOUNT-008"
+  },
+  "SIM-X-b2452c11afd3ca73": {
+    "platform": "x",
+    "narrative": "credential_compromise",
+    "coordination_group": "X-CL-003",
+    "account_id": "SIM-X-ACCOUNT-009"
+  },
+  "SIM-X-8229866126befa09": {
+    "platform": "x",
+    "narrative": "credential_compromise",
+    "coordination_group": "X-CL-003",
+    "account_id": "SIM-X-ACCOUNT-007"
+  },
+  "SIM-X-79f6a257298c97fd": {
+    "platform": "x",
+    "narrative": "credential_compromise",
+    "coordination_group": "X-CL-003",
+    "account_id": "SIM-X-ACCOUNT-008"
+  },
+  "SIM-X-1fbb4b79952e3265": {
+    "platform": "x",
+    "narrative": "credential_compromise",
+    "coordination_group": "X-CL-003",
+    "account_id": "SIM-X-ACCOUNT-009"
+  },
+  "SIM-X-4ac4a7f9d78993e6": {
+    "platform": "x",
+    "narrative": "credential_compromise",
+    "coordination_group": "X-CL-003",
+    "account_id": "SIM-X-ACCOUNT-007"
+  },
+  "SIM-X-a9f495957b48ac6e": {
+    "platform": "x",
+    "narrative": "credential_compromise",
+    "coordination_group": "X-CL-003",
+    "account_id": "SIM-X-ACCOUNT-008"
+  },
+  "SIM-X-dcd1597c9e26c699": {
+    "platform": "x",
+    "narrative": "credential_compromise",
+    "coordination_group": "X-CL-003",
+    "account_id": "SIM-X-ACCOUNT-009"
+  },
+  "SIM-X-78e6dd3cf29e0c3e": {
+    "platform": "x",
+    "narrative": "credential_compromise",
+    "coordination_group": "X-CL-003",
+    "account_id": "SIM-X-ACCOUNT-007"
+  },
+  "SIM-X-a2cc8e0a52a728f8": {
+    "platform": "x",
+    "narrative": "credential_compromise",
+    "coordination_group": "X-CL-003",
+    "account_id": "SIM-X-ACCOUNT-008"
+  },
+  "SIM-X-cfe24e0b1f2b7d3d": {
+    "platform": "x",
+    "narrative": "data_sale_claim",
+    "coordination_group": "X-CL-004",
+    "account_id": "SIM-X-ACCOUNT-010"
+  },
+  "SIM-X-a9734722d0662b01": {
+    "platform": "x",
+    "narrative": "data_sale_claim",
+    "coordination_group": "X-CL-004",
+    "account_id": "SIM-X-ACCOUNT-011"
+  },
+  "SIM-X-0024b9af3a1852e0": {
+    "platform": "x",
+    "narrative": "data_sale_claim",
+    "coordination_group": "X-CL-004",
+    "account_id": "SIM-X-ACCOUNT-012"
+  },
+  "SIM-X-4b52bec9a4073d25": {
+    "platform": "x",
+    "narrative": "data_sale_claim",
+    "coordination_group": "X-CL-004",
+    "account_id": "SIM-X-ACCOUNT-010"
+  },
+  "SIM-X-098ca12b7d7d2685": {
+    "platform": "x",
+    "narrative": "data_sale_claim",
+    "coordination_group": "X-CL-004",
+    "account_id": "SIM-X-ACCOUNT-011"
+  },
+  "SIM-X-292e233c55bf1c5b": {
+    "platform": "x",
+    "narrative": "data_sale_claim",
+    "coordination_group": "X-CL-004",
+    "account_id": "SIM-X-ACCOUNT-012"
+  },
+  "SIM-X-5816c6365ca991e9": {
+    "platform": "x",
+    "narrative": "data_sale_claim",
+    "coordination_group": "X-CL-004",
+    "account_id": "SIM-X-ACCOUNT-010"
+  },
+  "SIM-X-9225f96ffe014e2d": {
+    "platform": "x",
+    "narrative": "data_sale_claim",
+    "coordination_group": "X-CL-004",
+    "account_id": "SIM-X-ACCOUNT-011"
+  },
+  "SIM-X-4e58a5fd1f9fd90e": {
+    "platform": "x",
+    "narrative": "data_sale_claim",
+    "coordination_group": "X-CL-004",
+    "account_id": "SIM-X-ACCOUNT-012"
+  },
+  "SIM-X-dc83e4ca86d932b0": {
+    "platform": "x",
+    "narrative": "data_sale_claim",
+    "coordination_group": "X-CL-004",
+    "account_id": "SIM-X-ACCOUNT-010"
+  },
+  "SIM-X-cd988f227ee4c74a": {
+    "platform": "x",
+    "narrative": "data_sale_claim",
+    "coordination_group": "X-CL-004",
+    "account_id": "SIM-X-ACCOUNT-011"
+  },
+  "SIM-X-51664b5515e8d7e6": {
+    "platform": "x",
+    "narrative": "data_sale_claim",
+    "coordination_group": "X-CL-004",
+    "account_id": "SIM-X-ACCOUNT-012"
+  },
+  "SIM-X-c151314ef43ef48e": {
+    "platform": "x",
+    "narrative": "data_sale_claim",
+    "coordination_group": "X-CL-004",
+    "account_id": "SIM-X-ACCOUNT-010"
+  },
+  "SIM-X-76a1505de3c91993": {
+    "platform": "x",
+    "narrative": "data_sale_claim",
+    "coordination_group": "X-CL-004",
+    "account_id": "SIM-X-ACCOUNT-011"
+  },
+  "SIM-X-12c7373c08220d95": {
+    "platform": "x",
+    "narrative": "data_sale_claim",
+    "coordination_group": "X-CL-004",
+    "account_id": "SIM-X-ACCOUNT-012"
+  },
+  "SIM-X-73851fee342d4103": {
+    "platform": "x",
+    "narrative": "data_sale_claim",
+    "coordination_group": "X-CL-004",
+    "account_id": "SIM-X-ACCOUNT-010"
+  },
+  "SIM-X-0d591100e59a77e8": {
+    "platform": "x",
+    "narrative": "data_sale_claim",
+    "coordination_group": "X-CL-004",
+    "account_id": "SIM-X-ACCOUNT-011"
+  },
+  "SIM-X-0754a30784edb204": {
+    "platform": "x",
+    "narrative": "data_sale_claim",
+    "coordination_group": "X-CL-004",
+    "account_id": "SIM-X-ACCOUNT-012"
+  },
+  "SIM-X-bddebf147030bea3": {
+    "platform": "x",
+    "narrative": "data_sale_claim",
+    "coordination_group": "X-CL-004",
+    "account_id": "SIM-X-ACCOUNT-010"
+  },
+  "SIM-X-ba9723a46181f457": {
+    "platform": "x",
+    "narrative": "data_sale_claim",
+    "coordination_group": "X-CL-004",
+    "account_id": "SIM-X-ACCOUNT-011"
+  },
+  "SIM-X-aee676ec5f950a51": {
+    "platform": "x",
+    "narrative": "data_breach_claim",
+    "coordination_group": null,
+    "account_id": "SIM-X-ACCOUNT-006"
+  },
+  "SIM-X-fb57ef04fe2de4bf": {
+    "platform": "x",
+    "narrative": "data_sale_claim",
+    "coordination_group": null,
+    "account_id": "SIM-X-ACCOUNT-009"
+  },
+  "SIM-X-3a5bbe69927c53e7": {
+    "platform": "x",
+    "narrative": "customer_data_leak",
+    "coordination_group": null,
+    "account_id": "SIM-X-ACCOUNT-001"
+  },
+  "SIM-X-32d55e0b57bedcfa": {
+    "platform": "x",
+    "narrative": "data_sale_claim",
+    "coordination_group": null,
+    "account_id": "SIM-X-ACCOUNT-001"
+  },
+  "SIM-X-cb64c3d0d5cf3648": {
+    "platform": "x",
+    "narrative": "verification_and_response",
+    "coordination_group": null,
+    "account_id": "SIM-X-ACCOUNT-001"
+  },
+  "SIM-X-3a6b97020073b159": {
+    "platform": "x",
+    "narrative": "credential_compromise",
+    "coordination_group": null,
+    "account_id": "SIM-X-ACCOUNT-005"
+  },
+  "SIM-X-ebd658499103aee1": {
+    "platform": "x",
+    "narrative": "data_breach_claim",
+    "coordination_group": null,
+    "account_id": "SIM-X-ACCOUNT-001"
+  },
+  "SIM-X-4e656798f972260f": {
+    "platform": "x",
+    "narrative": "verification_and_response",
+    "coordination_group": null,
+    "account_id": "SIM-X-ACCOUNT-006"
+  },
+  "SIM-X-c310c8bc1d8af2f0": {
+    "platform": "x",
+    "narrative": "data_breach_claim",
+    "coordination_group": null,
+    "account_id": "SIM-X-ACCOUNT-005"
+  },
+  "SIM-X-e2b51990d851c263": {
+    "platform": "x",
+    "narrative": "verification_and_response",
+    "coordination_group": null,
+    "account_id": "SIM-X-ACCOUNT-012"
+  },
+  "SIM-X-56ee1a37c2f978ac": {
+    "platform": "x",
+    "narrative": "verification_and_response",
+    "coordination_group": null,
+    "account_id": "SIM-X-ACCOUNT-006"
+  },
+  "SIM-X-a326537f7040cb04": {
+    "platform": "x",
+    "narrative": "verification_and_response",
+    "coordination_group": null,
+    "account_id": "SIM-X-ACCOUNT-007"
+  },
+  "SIM-X-877cf822fb66adf3": {
+    "platform": "x",
+    "narrative": "customer_data_leak",
+    "coordination_group": null,
+    "account_id": "SIM-X-ACCOUNT-012"
+  },
+  "SIM-X-4b880cb1e3204091": {
+    "platform": "x",
+    "narrative": "data_sale_claim",
+    "coordination_group": null,
+    "account_id": "SIM-X-ACCOUNT-004"
+  },
+  "SIM-X-18a21e872d552404": {
+    "platform": "x",
+    "narrative": "customer_reaction",
+    "coordination_group": null,
+    "account_id": "SIM-X-ACCOUNT-004"
+  },
+  "SIM-X-fbf1f043dc3f533b": {
+    "platform": "x",
+    "narrative": "verification_and_response",
+    "coordination_group": null,
+    "account_id": "SIM-X-ACCOUNT-004"
+  },
+  "SIM-X-66ca895a459581ab": {
+    "platform": "x",
+    "narrative": "customer_reaction",
+    "coordination_group": null,
+    "account_id": "SIM-X-ACCOUNT-008"
+  },
+  "SIM-X-e09928c0cc6d4bf1": {
+    "platform": "x",
+    "narrative": "verification_and_response",
+    "coordination_group": null,
+    "account_id": "SIM-X-ACCOUNT-012"
+  },
+  "SIM-X-b63028dd2b36e606": {
+    "platform": "x",
+    "narrative": "data_sale_claim",
+    "coordination_group": null,
+    "account_id": "SIM-X-ACCOUNT-002"
+  },
+  "SIM-X-0ee842367d8e22bd": {
+    "platform": "x",
+    "narrative": "data_sale_claim",
+    "coordination_group": null,
+    "account_id": "SIM-X-ACCOUNT-002"
+  },
+  "SIM-X-ae0beadb96520e33": {
+    "platform": "x",
+    "narrative": "customer_reaction",
+    "coordination_group": null,
+    "account_id": "SIM-X-ACCOUNT-008"
+  },
+  "SIM-X-dc5c94b9a13a4cad": {
+    "platform": "x",
+    "narrative": "verification_and_response",
+    "coordination_group": null,
+    "account_id": "SIM-X-ACCOUNT-003"
+  },
+  "SIM-X-8cad1ba35ec2ab09": {
+    "platform": "x",
+    "narrative": "data_sale_claim",
+    "coordination_group": null,
+    "account_id": "SIM-X-ACCOUNT-009"
+  },
+  "SIM-X-a3d40c0a34c96dbe": {
+    "platform": "x",
+    "narrative": "credential_compromise",
+    "coordination_group": null,
+    "account_id": "SIM-X-ACCOUNT-005"
+  },
+  "SIM-X-1fcf451627247fe8": {
+    "platform": "x",
+    "narrative": "customer_data_leak",
+    "coordination_group": null,
+    "account_id": "SIM-X-ACCOUNT-012"
+  },
+  "SIM-X-2b7f394df3ed1ad2": {
+    "platform": "x",
+    "narrative": "data_breach_claim",
+    "coordination_group": null,
+    "account_id": "SIM-X-ACCOUNT-007"
+  },
+  "SIM-X-a2e80bf2233319e1": {
+    "platform": "x",
+    "narrative": "customer_reaction",
+    "coordination_group": null,
+    "account_id": "SIM-X-ACCOUNT-001"
+  },
+  "SIM-X-83f6a5eb34c2b81d": {
+    "platform": "x",
+    "narrative": "data_sale_claim",
+    "coordination_group": null,
+    "account_id": "SIM-X-ACCOUNT-007"
+  },
+  "SIM-X-1104ab7333ea1a2b": {
+    "platform": "x",
+    "narrative": "data_breach_claim",
+    "coordination_group": null,
+    "account_id": "SIM-X-ACCOUNT-008"
+  },
+  "SIM-X-62c4520a3c4d72b4": {
+    "platform": "x",
+    "narrative": "customer_reaction",
+    "coordination_group": null,
+    "account_id": "SIM-X-ACCOUNT-010"
+  },
+  "SIM-X-a338daab2c0c46ec": {
+    "platform": "x",
+    "narrative": "customer_data_leak",
+    "coordination_group": null,
+    "account_id": "SIM-X-ACCOUNT-007"
+  },
+  "SIM-X-59e95c5ec7fdd637": {
+    "platform": "x",
+    "narrative": "credential_compromise",
+    "coordination_group": null,
+    "account_id": "SIM-X-ACCOUNT-008"
+  },
+  "SIM-X-588fdc9e07760154": {
+    "platform": "x",
+    "narrative": "data_sale_claim",
+    "coordination_group": null,
+    "account_id": "SIM-X-ACCOUNT-002"
+  },
+  "SIM-X-ca3d6bfaa18838f6": {
+    "platform": "x",
+    "narrative": "verification_and_response",
+    "coordination_group": null,
+    "account_id": "SIM-X-ACCOUNT-002"
+  },
+  "SIM-X-0c62fef0031d2755": {
+    "platform": "x",
+    "narrative": "customer_data_leak",
+    "coordination_group": null,
+    "account_id": "SIM-X-ACCOUNT-003"
+  },
+  "SIM-X-3b15c9465e7ca9e7": {
+    "platform": "x",
+    "narrative": "credential_compromise",
+    "coordination_group": null,
+    "account_id": "SIM-X-ACCOUNT-005"
+  },
+  "SIM-X-923b7904d7bbf512": {
+    "platform": "x",
+    "narrative": "customer_reaction",
+    "coordination_group": null,
+    "account_id": "SIM-X-ACCOUNT-002"
+  },
+  "SIM-X-f5f21f31aa430708": {
+    "platform": "x",
+    "narrative": "customer_data_leak",
+    "coordination_group": null,
+    "account_id": "SIM-X-ACCOUNT-012"
+  },
+  "SIM-X-d684638c767fd055": {
+    "platform": "x",
+    "narrative": "data_breach_claim",
+    "coordination_group": null,
+    "account_id": "SIM-X-ACCOUNT-010"
+  },
+  "SIM-X-87d51c9da7f229e8": {
+    "platform": "x",
+    "narrative": "verification_and_response",
+    "coordination_group": null,
+    "account_id": "SIM-X-ACCOUNT-009"
+  },
+  "SIM-X-a5dec9d9b8a0fc98": {
+    "platform": "x",
+    "narrative": "verification_and_response",
+    "coordination_group": null,
+    "account_id": "SIM-X-ACCOUNT-006"
+  },
+  "SIM-X-3a56a69a879800b9": {
+    "platform": "x",
+    "narrative": "customer_reaction",
+    "coordination_group": null,
+    "account_id": "SIM-X-ACCOUNT-005"
+  },
+  "SIM-X-633b0e30dd0332b0": {
+    "platform": "x",
+    "narrative": "customer_data_leak",
+    "coordination_group": null,
+    "account_id": "SIM-X-ACCOUNT-006"
+  },
+  "SIM-X-0b127dbb0e583a48": {
+    "platform": "x",
+    "narrative": "verification_and_response",
+    "coordination_group": null,
+    "account_id": "SIM-X-ACCOUNT-010"
+  },
+  "SIM-X-bfe6ba56f5afb222": {
+    "platform": "x",
+    "narrative": "customer_data_leak",
+    "coordination_group": null,
+    "account_id": "SIM-X-ACCOUNT-008"
+  },
+  "SIM-X-be03f1acf0c4efe9": {
+    "platform": "x",
+    "narrative": "customer_reaction",
+    "coordination_group": null,
+    "account_id": "SIM-X-ACCOUNT-005"
+  },
+  "SIM-X-fe42cb2cd16fb0bc": {
+    "platform": "x",
+    "narrative": "customer_data_leak",
+    "coordination_group": null,
+    "account_id": "SIM-X-ACCOUNT-009"
+  },
+  "SIM-X-481a45fb583eeefd": {
+    "platform": "x",
+    "narrative": "data_sale_claim",
+    "coordination_group": null,
+    "account_id": "SIM-X-ACCOUNT-004"
+  },
+  "SIM-X-89d3f1d0dd5e4375": {
+    "platform": "x",
+    "narrative": "customer_reaction",
+    "coordination_group": null,
+    "account_id": "SIM-X-ACCOUNT-009"
+  },
+  "SIM-X-9674c6b90423be14": {
+    "platform": "x",
+    "narrative": "credential_compromise",
+    "coordination_group": null,
+    "account_id": "SIM-X-ACCOUNT-005"
+  },
+  "SIM-X-f0080e94f9a3c7f2": {
+    "platform": "x",
+    "narrative": "customer_data_leak",
+    "coordination_group": null,
+    "account_id": "SIM-X-ACCOUNT-012"
+  },
+  "SIM-X-63d047f9dceec033": {
+    "platform": "x",
+    "narrative": "customer_reaction",
+    "coordination_group": null,
+    "account_id": "SIM-X-ACCOUNT-009"
+  },
+  "SIM-X-d4e746ceb47ded6a": {
+    "platform": "x",
+    "narrative": "data_breach_claim",
+    "coordination_group": null,
+    "account_id": "SIM-X-ACCOUNT-005"
+  },
+  "SIM-X-cb23c85d0a74bd8e": {
+    "platform": "x",
+    "narrative": "customer_data_leak",
+    "coordination_group": null,
+    "account_id": "SIM-X-ACCOUNT-012"
+  },
+  "SIM-X-85653cc06c9272d8": {
+    "platform": "x",
+    "narrative": "credential_compromise",
+    "coordination_group": null,
+    "account_id": "SIM-X-ACCOUNT-008"
+  },
+  "SIM-X-9e2e2fe2edcafec6": {
+    "platform": "x",
+    "narrative": "data_sale_claim",
+    "coordination_group": null,
+    "account_id": "SIM-X-ACCOUNT-002"
+  },
+  "SIM-X-f4a097b7b25b6525": {
+    "platform": "x",
+    "narrative": "customer_data_leak",
+    "coordination_group": null,
+    "account_id": "SIM-X-ACCOUNT-002"
+  },
+  "SIM-X-63364e3cf62acffd": {
+    "platform": "x",
+    "narrative": "data_sale_claim",
+    "coordination_group": null,
+    "account_id": "SIM-X-ACCOUNT-009"
+  },
+  "SIM-X-dc8d51dcdd1620ac": {
+    "platform": "x",
+    "narrative": "customer_reaction",
+    "coordination_group": null,
+    "account_id": "SIM-X-ACCOUNT-010"
+  },
+  "SIM-X-c18aee56a3f91f3c": {
+    "platform": "x",
+    "narrative": "credential_compromise",
+    "coordination_group": null,
+    "account_id": "SIM-X-ACCOUNT-004"
+  },
+  "SIM-X-96b1f2abc91a9ef0": {
+    "platform": "x",
+    "narrative": "data_breach_claim",
+    "coordination_group": null,
+    "account_id": "SIM-X-ACCOUNT-003"
+  },
+  "SIM-X-e4d2887292ae9a68": {
+    "platform": "x",
+    "narrative": "credential_compromise",
+    "coordination_group": null,
+    "account_id": "SIM-X-ACCOUNT-012"
+  },
+  "SIM-X-f4625a08bfe455aa": {
+    "platform": "x",
+    "narrative": "customer_reaction",
+    "coordination_group": null,
+    "account_id": "SIM-X-ACCOUNT-011"
+  },
+  "SIM-X-7766046ee7947e5b": {
+    "platform": "x",
+    "narrative": "credential_compromise",
+    "coordination_group": null,
+    "account_id": "SIM-X-ACCOUNT-003"
+  },
+  "SIM-X-489e95903422cc07": {
+    "platform": "x",
+    "narrative": "customer_reaction",
+    "coordination_group": null,
+    "account_id": "SIM-X-ACCOUNT-012"
+  },
+  "SIM-X-e2e128e17296ea98": {
+    "platform": "x",
+    "narrative": "credential_compromise",
+    "coordination_group": null,
+    "account_id": "SIM-X-ACCOUNT-007"
+  },
+  "SIM-X-96476abf66ec8bf4": {
+    "platform": "x",
+    "narrative": "verification_and_response",
+    "coordination_group": null,
+    "account_id": "SIM-X-ACCOUNT-007"
+  },
+  "SIM-X-2185a38f45e4c4b9": {
+    "platform": "x",
+    "narrative": "customer_reaction",
+    "coordination_group": null,
+    "account_id": "SIM-X-ACCOUNT-010"
+  },
+  "SIM-X-5f1235cbe31b10b1": {
+    "platform": "x",
+    "narrative": "verification_and_response",
+    "coordination_group": null,
+    "account_id": "SIM-X-ACCOUNT-009"
+  },
+  "SIM-X-6f4795bdab7286fa": {
+    "platform": "x",
+    "narrative": "credential_compromise",
+    "coordination_group": null,
+    "account_id": "SIM-X-ACCOUNT-008"
+  },
+  "SIM-X-b23eb13974ac2f4e": {
+    "platform": "x",
+    "narrative": "verification_and_response",
+    "coordination_group": null,
+    "account_id": "SIM-X-ACCOUNT-007"
+  },
+  "SIM-X-ebd7ce7a3a31eea8": {
+    "platform": "x",
+    "narrative": "data_breach_claim",
+    "coordination_group": null,
+    "account_id": "SIM-X-ACCOUNT-008"
+  },
+  "SIM-X-cb97d8b00c6eb465": {
+    "platform": "x",
+    "narrative": "verification_and_response",
+    "coordination_group": null,
+    "account_id": "SIM-X-ACCOUNT-001"
+  },
+  "SIM-X-75e7c5536c6efb1a": {
+    "platform": "x",
+    "narrative": "data_sale_claim",
+    "coordination_group": null,
+    "account_id": "SIM-X-ACCOUNT-010"
+  },
+  "SIM-X-43657a5e9e2bd533": {
+    "platform": "x",
+    "narrative": "data_sale_claim",
+    "coordination_group": null,
+    "account_id": "SIM-X-ACCOUNT-005"
+  },
+  "SIM-X-6cda8745a83dae88": {
+    "platform": "x",
+    "narrative": "customer_data_leak",
+    "coordination_group": null,
+    "account_id": "SIM-X-ACCOUNT-012"
+  },
+  "SIM-X-9fa22af1a9fae577": {
+    "platform": "x",
+    "narrative": "data_sale_claim",
+    "coordination_group": null,
+    "account_id": "SIM-X-ACCOUNT-002"
+  },
+  "SIM-X-e0c0887e3a68a761": {
+    "platform": "x",
+    "narrative": "credential_compromise",
+    "coordination_group": null,
+    "account_id": "SIM-X-ACCOUNT-012"
+  },
+  "SIM-X-def66d87d9ebaeec": {
+    "platform": "x",
+    "narrative": "customer_data_leak",
+    "coordination_group": null,
+    "account_id": "SIM-X-ACCOUNT-007"
+  },
+  "SIM-X-e8b041d5ff02c8c5": {
+    "platform": "x",
+    "narrative": "credential_compromise",
+    "coordination_group": null,
+    "account_id": "SIM-X-ACCOUNT-009"
+  },
+  "SIM-X-4dae5436634aa3e0": {
+    "platform": "x",
+    "narrative": "customer_data_leak",
+    "coordination_group": null,
+    "account_id": "SIM-X-ACCOUNT-008"
+  },
+  "SIM-X-7e1ade4d2e52b867": {
+    "platform": "x",
+    "narrative": "data_sale_claim",
+    "coordination_group": null,
+    "account_id": "SIM-X-ACCOUNT-009"
+  },
+  "SIM-X-0138319b0cedcf27": {
+    "platform": "x",
+    "narrative": "data_sale_claim",
+    "coordination_group": null,
+    "account_id": "SIM-X-ACCOUNT-004"
+  },
+  "SIM-X-1854e81ec1a1419c": {
+    "platform": "x",
+    "narrative": "verification_and_response",
+    "coordination_group": null,
+    "account_id": "SIM-X-ACCOUNT-011"
+  },
+  "SIM-X-4ade08876d26f3cc": {
+    "platform": "x",
+    "narrative": "data_sale_claim",
+    "coordination_group": null,
+    "account_id": "SIM-X-ACCOUNT-002"
+  },
+  "SIM-X-95dc7227b6e06218": {
+    "platform": "x",
+    "narrative": "customer_data_leak",
+    "coordination_group": null,
+    "account_id": "SIM-X-ACCOUNT-011"
+  },
+  "SIM-X-74efa8243c30354b": {
+    "platform": "x",
+    "narrative": "credential_compromise",
+    "coordination_group": null,
+    "account_id": "SIM-X-ACCOUNT-002"
+  },
+  "SIM-X-1d541472ba8cf141": {
+    "platform": "x",
+    "narrative": "customer_reaction",
+    "coordination_group": null,
+    "account_id": "SIM-X-ACCOUNT-001"
+  },
+  "SIM-X-293969e7325bffbb": {
+    "platform": "x",
+    "narrative": "verification_and_response",
+    "coordination_group": null,
+    "account_id": "SIM-X-ACCOUNT-002"
+  },
+  "SIM-X-d18aff4c6e9987eb": {
+    "platform": "x",
+    "narrative": "credential_compromise",
+    "coordination_group": null,
+    "account_id": "SIM-X-ACCOUNT-001"
+  },
+  "SIM-X-cfa750cafe2e1948": {
+    "platform": "x",
+    "narrative": "data_sale_claim",
+    "coordination_group": null,
+    "account_id": "SIM-X-ACCOUNT-009"
+  },
+  "SIM-X-a199de368dd51db5": {
+    "platform": "x",
+    "narrative": "verification_and_response",
+    "coordination_group": null,
+    "account_id": "SIM-X-ACCOUNT-010"
+  },
+  "SIM-X-685ca008e3b97f24": {
+    "platform": "x",
+    "narrative": "verification_and_response",
+    "coordination_group": null,
+    "account_id": "SIM-X-ACCOUNT-005"
+  },
+  "SIM-X-a9cf270ed6e99f66": {
+    "platform": "x",
+    "narrative": "credential_compromise",
+    "coordination_group": null,
+    "account_id": "SIM-X-ACCOUNT-008"
+  },
+  "SIM-X-33eae97fc1c8a8e5": {
+    "platform": "x",
+    "narrative": "data_sale_claim",
+    "coordination_group": null,
+    "account_id": "SIM-X-ACCOUNT-004"
+  },
+  "SIM-X-700d61bf7f7d62f4": {
+    "platform": "x",
+    "narrative": "verification_and_response",
+    "coordination_group": null,
+    "account_id": "SIM-X-ACCOUNT-005"
+  },
+  "SIM-X-d1484354f2035c19": {
+    "platform": "x",
+    "narrative": "data_breach_claim",
+    "coordination_group": null,
+    "account_id": "SIM-X-ACCOUNT-012"
+  },
+  "SIM-X-9df87487486df0f3": {
+    "platform": "x",
+    "narrative": "customer_data_leak",
+    "coordination_group": null,
+    "account_id": "SIM-X-ACCOUNT-011"
+  },
+  "SIM-X-e165d83f4fe65cb2": {
+    "platform": "x",
+    "narrative": "data_breach_claim",
+    "coordination_group": null,
+    "account_id": "SIM-X-ACCOUNT-008"
+  },
+  "SIM-X-c3b5d7069776d21b": {
+    "platform": "x",
+    "narrative": "customer_data_leak",
+    "coordination_group": null,
+    "account_id": "SIM-X-ACCOUNT-007"
+  },
+  "SIM-X-d7bdd87dd191e4a4": {
+    "platform": "x",
+    "narrative": "customer_data_leak",
+    "coordination_group": null,
+    "account_id": "SIM-X-ACCOUNT-005"
+  },
+  "SIM-X-d68da8b41cc68689": {
+    "platform": "x",
+    "narrative": "data_breach_claim",
+    "coordination_group": null,
+    "account_id": "SIM-X-ACCOUNT-008"
+  },
+  "SIM-X-4d7d2c2c9f87f201": {
+    "platform": "x",
+    "narrative": "data_sale_claim",
+    "coordination_group": null,
+    "account_id": "SIM-X-ACCOUNT-002"
+  },
+  "SIM-X-314f5c854b3ad939": {
+    "platform": "x",
+    "narrative": "verification_and_response",
+    "coordination_group": null,
+    "account_id": "SIM-X-ACCOUNT-012"
+  },
+  "SIM-X-c4550fd6a818d329": {
+    "platform": "x",
+    "narrative": "customer_data_leak",
+    "coordination_group": null,
+    "account_id": "SIM-X-ACCOUNT-011"
+  },
+  "SIM-X-a68b0c4d7ca42ad3": {
+    "platform": "x",
+    "narrative": "verification_and_response",
+    "coordination_group": null,
+    "account_id": "SIM-X-ACCOUNT-002"
+  },
+  "SIM-X-f2b2354bcb80522f": {
+    "platform": "x",
+    "narrative": "data_sale_claim",
+    "coordination_group": null,
+    "account_id": "SIM-X-ACCOUNT-005"
+  },
+  "SIM-X-f470b3cf1358e028": {
+    "platform": "x",
+    "narrative": "credential_compromise",
+    "coordination_group": null,
+    "account_id": "SIM-X-ACCOUNT-008"
+  },
+  "SIM-X-ab6f829a1c8edb58": {
+    "platform": "x",
+    "narrative": "data_breach_claim",
+    "coordination_group": null,
+    "account_id": "SIM-X-ACCOUNT-011"
+  },
+  "SIM-X-1f7a73fdcbc4b483": {
+    "platform": "x",
+    "narrative": "customer_data_leak",
+    "coordination_group": null,
+    "account_id": "SIM-X-ACCOUNT-006"
+  },
+  "SIM-X-c9eda7907afddb87": {
+    "platform": "x",
+    "narrative": "customer_reaction",
+    "coordination_group": null,
+    "account_id": "SIM-X-ACCOUNT-006"
+  },
+  "SIM-X-1c7aafa62c4af7ba": {
+    "platform": "x",
+    "narrative": "data_breach_claim",
+    "coordination_group": null,
+    "account_id": "SIM-X-ACCOUNT-008"
+  },
+  "SIM-X-d39c6b8c325b295b": {
+    "platform": "x",
+    "narrative": "customer_reaction",
+    "coordination_group": null,
+    "account_id": "SIM-X-ACCOUNT-003"
+  },
+  "SIM-X-73fdb960a7e18df9": {
+    "platform": "x",
+    "narrative": "customer_data_leak",
+    "coordination_group": null,
+    "account_id": "SIM-X-ACCOUNT-006"
+  },
+  "SIM-X-834f4d93568b73e2": {
+    "platform": "x",
+    "narrative": "verification_and_response",
+    "coordination_group": null,
+    "account_id": "SIM-X-ACCOUNT-002"
+  },
+  "SIM-X-6f867083eb8f635c": {
+    "platform": "x",
+    "narrative": "data_breach_claim",
+    "coordination_group": null,
+    "account_id": "SIM-X-ACCOUNT-006"
+  },
+  "SIM-X-69cfbc06a3aed195": {
+    "platform": "x",
+    "narrative": "verification_and_response",
+    "coordination_group": null,
+    "account_id": "SIM-X-ACCOUNT-002"
+  },
+  "SIM-X-001d86cd9bf3e86e": {
+    "platform": "x",
+    "narrative": "data_sale_claim",
+    "coordination_group": null,
+    "account_id": "SIM-X-ACCOUNT-002"
+  },
+  "SIM-X-53ac3fab9610e5e5": {
+    "platform": "x",
+    "narrative": "verification_and_response",
+    "coordination_group": null,
+    "account_id": "SIM-X-ACCOUNT-008"
+  },
+  "SIM-X-c333c813fde36e76": {
+    "platform": "x",
+    "narrative": "data_sale_claim",
+    "coordination_group": null,
+    "account_id": "SIM-X-ACCOUNT-002"
+  },
+  "SIM-YT-ee3d1b215fc0d4ab": {
+    "platform": "youtube",
+    "narrative": "data_breach_claim",
+    "coordination_group": "YT-CL-001",
+    "account_id": "SIM-YT-CHANNEL-001"
+  },
+  "SIM-YT-fb5ec7d6dfbea50f": {
+    "platform": "youtube",
+    "narrative": "data_breach_claim",
+    "coordination_group": "YT-CL-001",
+    "account_id": "SIM-YT-CHANNEL-002"
+  },
+  "SIM-YT-eacf06b222353a3a": {
+    "platform": "youtube",
+    "narrative": "data_breach_claim",
+    "coordination_group": "YT-CL-001",
+    "account_id": "SIM-YT-CHANNEL-003"
+  },
+  "SIM-YT-6c7fab0af6ee3155": {
+    "platform": "youtube",
+    "narrative": "data_breach_claim",
+    "coordination_group": "YT-CL-001",
+    "account_id": "SIM-YT-CHANNEL-001"
+  },
+  "SIM-YT-161b3c02f3457190": {
+    "platform": "youtube",
+    "narrative": "data_breach_claim",
+    "coordination_group": "YT-CL-001",
+    "account_id": "SIM-YT-CHANNEL-002"
+  },
+  "SIM-YT-b0ae7517cb37f31b": {
+    "platform": "youtube",
+    "narrative": "data_breach_claim",
+    "coordination_group": "YT-CL-001",
+    "account_id": "SIM-YT-CHANNEL-003"
+  },
+  "SIM-YT-140fd53fc1ccd829": {
+    "platform": "youtube",
+    "narrative": "data_breach_claim",
+    "coordination_group": "YT-CL-001",
+    "account_id": "SIM-YT-CHANNEL-001"
+  },
+  "SIM-YT-254fb35c054a76fb": {
+    "platform": "youtube",
+    "narrative": "data_breach_claim",
+    "coordination_group": "YT-CL-001",
+    "account_id": "SIM-YT-CHANNEL-002"
+  },
+  "SIM-YT-5dedd11b3a43dc58": {
+    "platform": "youtube",
+    "narrative": "data_breach_claim",
+    "coordination_group": "YT-CL-001",
+    "account_id": "SIM-YT-CHANNEL-003"
+  },
+  "SIM-YT-a7c793e32d8cb7d5": {
+    "platform": "youtube",
+    "narrative": "data_breach_claim",
+    "coordination_group": "YT-CL-001",
+    "account_id": "SIM-YT-CHANNEL-001"
+  },
+  "SIM-YT-e620daa29ccee065": {
+    "platform": "youtube",
+    "narrative": "data_breach_claim",
+    "coordination_group": "YT-CL-001",
+    "account_id": "SIM-YT-CHANNEL-002"
+  },
+  "SIM-YT-b32f1d16bb455bf1": {
+    "platform": "youtube",
+    "narrative": "data_breach_claim",
+    "coordination_group": "YT-CL-001",
+    "account_id": "SIM-YT-CHANNEL-003"
+  },
+  "SIM-YT-d20c314ae84808d5": {
+    "platform": "youtube",
+    "narrative": "data_breach_claim",
+    "coordination_group": "YT-CL-001",
+    "account_id": "SIM-YT-CHANNEL-001"
+  },
+  "SIM-YT-2bb8cd4cd65c7ceb": {
+    "platform": "youtube",
+    "narrative": "data_breach_claim",
+    "coordination_group": "YT-CL-001",
+    "account_id": "SIM-YT-CHANNEL-002"
+  },
+  "SIM-YT-03b53c5cdaae2e44": {
+    "platform": "youtube",
+    "narrative": "data_breach_claim",
+    "coordination_group": "YT-CL-001",
+    "account_id": "SIM-YT-CHANNEL-003"
+  },
+  "SIM-YT-960fa2a6b03d1166": {
+    "platform": "youtube",
+    "narrative": "data_breach_claim",
+    "coordination_group": "YT-CL-001",
+    "account_id": "SIM-YT-CHANNEL-001"
+  },
+  "SIM-YT-725a721decba465a": {
+    "platform": "youtube",
+    "narrative": "data_breach_claim",
+    "coordination_group": "YT-CL-001",
+    "account_id": "SIM-YT-CHANNEL-002"
+  },
+  "SIM-YT-87bee48e0866460e": {
+    "platform": "youtube",
+    "narrative": "data_breach_claim",
+    "coordination_group": "YT-CL-001",
+    "account_id": "SIM-YT-CHANNEL-003"
+  },
+  "SIM-YT-649e830aab3c7348": {
+    "platform": "youtube",
+    "narrative": "data_breach_claim",
+    "coordination_group": "YT-CL-001",
+    "account_id": "SIM-YT-CHANNEL-001"
+  },
+  "SIM-YT-570c49928da6ed4e": {
+    "platform": "youtube",
+    "narrative": "data_breach_claim",
+    "coordination_group": "YT-CL-001",
+    "account_id": "SIM-YT-CHANNEL-002"
+  },
+  "SIM-YT-73cf03fc86f9b0b9": {
+    "platform": "youtube",
+    "narrative": "customer_data_leak",
+    "coordination_group": "YT-CL-002",
+    "account_id": "SIM-YT-CHANNEL-004"
+  },
+  "SIM-YT-d89fb36da632c88a": {
+    "platform": "youtube",
+    "narrative": "customer_data_leak",
+    "coordination_group": "YT-CL-002",
+    "account_id": "SIM-YT-CHANNEL-005"
+  },
+  "SIM-YT-794150d175a09fa6": {
+    "platform": "youtube",
+    "narrative": "customer_data_leak",
+    "coordination_group": "YT-CL-002",
+    "account_id": "SIM-YT-CHANNEL-006"
+  },
+  "SIM-YT-4b86707eb90e30dc": {
+    "platform": "youtube",
+    "narrative": "customer_data_leak",
+    "coordination_group": "YT-CL-002",
+    "account_id": "SIM-YT-CHANNEL-004"
+  },
+  "SIM-YT-99b78aa2aa9613ca": {
+    "platform": "youtube",
+    "narrative": "customer_data_leak",
+    "coordination_group": "YT-CL-002",
+    "account_id": "SIM-YT-CHANNEL-005"
+  },
+  "SIM-YT-084bd1bed89b7b80": {
+    "platform": "youtube",
+    "narrative": "customer_data_leak",
+    "coordination_group": "YT-CL-002",
+    "account_id": "SIM-YT-CHANNEL-006"
+  },
+  "SIM-YT-a2285dca95bdcc52": {
+    "platform": "youtube",
+    "narrative": "customer_data_leak",
+    "coordination_group": "YT-CL-002",
+    "account_id": "SIM-YT-CHANNEL-004"
+  },
+  "SIM-YT-1f4d5349c7682ad1": {
+    "platform": "youtube",
+    "narrative": "customer_data_leak",
+    "coordination_group": "YT-CL-002",
+    "account_id": "SIM-YT-CHANNEL-005"
+  },
+  "SIM-YT-625c3552a9ad6ae0": {
+    "platform": "youtube",
+    "narrative": "customer_data_leak",
+    "coordination_group": "YT-CL-002",
+    "account_id": "SIM-YT-CHANNEL-006"
+  },
+  "SIM-YT-bea4fb43cb6c9744": {
+    "platform": "youtube",
+    "narrative": "customer_data_leak",
+    "coordination_group": "YT-CL-002",
+    "account_id": "SIM-YT-CHANNEL-004"
+  },
+  "SIM-YT-565fb71c73d6fe6d": {
+    "platform": "youtube",
+    "narrative": "customer_data_leak",
+    "coordination_group": "YT-CL-002",
+    "account_id": "SIM-YT-CHANNEL-005"
+  },
+  "SIM-YT-77273a51e7d1411b": {
+    "platform": "youtube",
+    "narrative": "customer_data_leak",
+    "coordination_group": "YT-CL-002",
+    "account_id": "SIM-YT-CHANNEL-006"
+  },
+  "SIM-YT-c4cdc801fb8c3efd": {
+    "platform": "youtube",
+    "narrative": "customer_data_leak",
+    "coordination_group": "YT-CL-002",
+    "account_id": "SIM-YT-CHANNEL-004"
+  },
+  "SIM-YT-dc2705688904f49e": {
+    "platform": "youtube",
+    "narrative": "customer_data_leak",
+    "coordination_group": "YT-CL-002",
+    "account_id": "SIM-YT-CHANNEL-005"
+  },
+  "SIM-YT-f22fb5db4bbd8e89": {
+    "platform": "youtube",
+    "narrative": "customer_data_leak",
+    "coordination_group": "YT-CL-002",
+    "account_id": "SIM-YT-CHANNEL-006"
+  },
+  "SIM-YT-0fc5f471e6022060": {
+    "platform": "youtube",
+    "narrative": "customer_data_leak",
+    "coordination_group": "YT-CL-002",
+    "account_id": "SIM-YT-CHANNEL-004"
+  },
+  "SIM-YT-6c056fe7cc5fb739": {
+    "platform": "youtube",
+    "narrative": "customer_data_leak",
+    "coordination_group": "YT-CL-002",
+    "account_id": "SIM-YT-CHANNEL-005"
+  },
+  "SIM-YT-fdae545369ffbafd": {
+    "platform": "youtube",
+    "narrative": "customer_data_leak",
+    "coordination_group": "YT-CL-002",
+    "account_id": "SIM-YT-CHANNEL-006"
+  },
+  "SIM-YT-ca9ad3a522b2653b": {
+    "platform": "youtube",
+    "narrative": "customer_data_leak",
+    "coordination_group": "YT-CL-002",
+    "account_id": "SIM-YT-CHANNEL-004"
+  },
+  "SIM-YT-53a14135ddcff85e": {
+    "platform": "youtube",
+    "narrative": "customer_data_leak",
+    "coordination_group": "YT-CL-002",
+    "account_id": "SIM-YT-CHANNEL-005"
+  },
+  "SIM-YT-9c2585153d08e7d0": {
+    "platform": "youtube",
+    "narrative": "credential_compromise",
+    "coordination_group": "YT-CL-003",
+    "account_id": "SIM-YT-CHANNEL-007"
+  },
+  "SIM-YT-9b6a8dd379b8d56f": {
+    "platform": "youtube",
+    "narrative": "credential_compromise",
+    "coordination_group": "YT-CL-003",
+    "account_id": "SIM-YT-CHANNEL-008"
+  },
+  "SIM-YT-f8a1410ca86341eb": {
+    "platform": "youtube",
+    "narrative": "credential_compromise",
+    "coordination_group": "YT-CL-003",
+    "account_id": "SIM-YT-CHANNEL-009"
+  },
+  "SIM-YT-c568145bb9995dfb": {
+    "platform": "youtube",
+    "narrative": "credential_compromise",
+    "coordination_group": "YT-CL-003",
+    "account_id": "SIM-YT-CHANNEL-007"
+  },
+  "SIM-YT-3fa2776172392de7": {
+    "platform": "youtube",
+    "narrative": "credential_compromise",
+    "coordination_group": "YT-CL-003",
+    "account_id": "SIM-YT-CHANNEL-008"
+  },
+  "SIM-YT-cf1eb57eb590333d": {
+    "platform": "youtube",
+    "narrative": "credential_compromise",
+    "coordination_group": "YT-CL-003",
+    "account_id": "SIM-YT-CHANNEL-009"
+  },
+  "SIM-YT-e6dfc66cbe5e45d2": {
+    "platform": "youtube",
+    "narrative": "credential_compromise",
+    "coordination_group": "YT-CL-003",
+    "account_id": "SIM-YT-CHANNEL-007"
+  },
+  "SIM-YT-0068378fd0e69fe8": {
+    "platform": "youtube",
+    "narrative": "credential_compromise",
+    "coordination_group": "YT-CL-003",
+    "account_id": "SIM-YT-CHANNEL-008"
+  },
+  "SIM-YT-e74caa1fb1d5b0d4": {
+    "platform": "youtube",
+    "narrative": "credential_compromise",
+    "coordination_group": "YT-CL-003",
+    "account_id": "SIM-YT-CHANNEL-009"
+  },
+  "SIM-YT-4604db6e9aeb842d": {
+    "platform": "youtube",
+    "narrative": "credential_compromise",
+    "coordination_group": "YT-CL-003",
+    "account_id": "SIM-YT-CHANNEL-007"
+  },
+  "SIM-YT-bdfe4d9c45d29166": {
+    "platform": "youtube",
+    "narrative": "credential_compromise",
+    "coordination_group": "YT-CL-003",
+    "account_id": "SIM-YT-CHANNEL-008"
+  },
+  "SIM-YT-b3c316b849d054f9": {
+    "platform": "youtube",
+    "narrative": "credential_compromise",
+    "coordination_group": "YT-CL-003",
+    "account_id": "SIM-YT-CHANNEL-009"
+  },
+  "SIM-YT-b5b826e1c72a9c58": {
+    "platform": "youtube",
+    "narrative": "credential_compromise",
+    "coordination_group": "YT-CL-003",
+    "account_id": "SIM-YT-CHANNEL-007"
+  },
+  "SIM-YT-f8f52789d393fd9e": {
+    "platform": "youtube",
+    "narrative": "credential_compromise",
+    "coordination_group": "YT-CL-003",
+    "account_id": "SIM-YT-CHANNEL-008"
+  },
+  "SIM-YT-4c5cdadaa5406631": {
+    "platform": "youtube",
+    "narrative": "credential_compromise",
+    "coordination_group": "YT-CL-003",
+    "account_id": "SIM-YT-CHANNEL-009"
+  },
+  "SIM-YT-954186f703455540": {
+    "platform": "youtube",
+    "narrative": "credential_compromise",
+    "coordination_group": "YT-CL-003",
+    "account_id": "SIM-YT-CHANNEL-007"
+  },
+  "SIM-YT-14a96ce5865a1e3c": {
+    "platform": "youtube",
+    "narrative": "credential_compromise",
+    "coordination_group": "YT-CL-003",
+    "account_id": "SIM-YT-CHANNEL-008"
+  },
+  "SIM-YT-9b37e9e9378760cc": {
+    "platform": "youtube",
+    "narrative": "credential_compromise",
+    "coordination_group": "YT-CL-003",
+    "account_id": "SIM-YT-CHANNEL-009"
+  },
+  "SIM-YT-d2dd3847cb78dcdc": {
+    "platform": "youtube",
+    "narrative": "credential_compromise",
+    "coordination_group": "YT-CL-003",
+    "account_id": "SIM-YT-CHANNEL-007"
+  },
+  "SIM-YT-0371dd1f1e1c347e": {
+    "platform": "youtube",
+    "narrative": "credential_compromise",
+    "coordination_group": "YT-CL-003",
+    "account_id": "SIM-YT-CHANNEL-008"
+  },
+  "SIM-YT-ae895f2edb695f8c": {
+    "platform": "youtube",
+    "narrative": "data_sale_claim",
+    "coordination_group": "YT-CL-004",
+    "account_id": "SIM-YT-CHANNEL-010"
+  },
+  "SIM-YT-7b5ed3d2346dae05": {
+    "platform": "youtube",
+    "narrative": "data_sale_claim",
+    "coordination_group": "YT-CL-004",
+    "account_id": "SIM-YT-CHANNEL-011"
+  },
+  "SIM-YT-14ed9927f4610654": {
+    "platform": "youtube",
+    "narrative": "data_sale_claim",
+    "coordination_group": "YT-CL-004",
+    "account_id": "SIM-YT-CHANNEL-012"
+  },
+  "SIM-YT-63fc95b71f2df3a2": {
+    "platform": "youtube",
+    "narrative": "data_sale_claim",
+    "coordination_group": "YT-CL-004",
+    "account_id": "SIM-YT-CHANNEL-010"
+  },
+  "SIM-YT-549025aeeddba1b6": {
+    "platform": "youtube",
+    "narrative": "data_sale_claim",
+    "coordination_group": "YT-CL-004",
+    "account_id": "SIM-YT-CHANNEL-011"
+  },
+  "SIM-YT-acb76813f37c9d1e": {
+    "platform": "youtube",
+    "narrative": "data_sale_claim",
+    "coordination_group": "YT-CL-004",
+    "account_id": "SIM-YT-CHANNEL-012"
+  },
+  "SIM-YT-d713487b216172f1": {
+    "platform": "youtube",
+    "narrative": "data_sale_claim",
+    "coordination_group": "YT-CL-004",
+    "account_id": "SIM-YT-CHANNEL-010"
+  },
+  "SIM-YT-582daa7b3a796848": {
+    "platform": "youtube",
+    "narrative": "data_sale_claim",
+    "coordination_group": "YT-CL-004",
+    "account_id": "SIM-YT-CHANNEL-011"
+  },
+  "SIM-YT-a9b3dacd2154f67d": {
+    "platform": "youtube",
+    "narrative": "data_sale_claim",
+    "coordination_group": "YT-CL-004",
+    "account_id": "SIM-YT-CHANNEL-012"
+  },
+  "SIM-YT-a8f9ffc767c934bc": {
+    "platform": "youtube",
+    "narrative": "data_sale_claim",
+    "coordination_group": "YT-CL-004",
+    "account_id": "SIM-YT-CHANNEL-010"
+  },
+  "SIM-YT-a2f8a8edb79c2d7f": {
+    "platform": "youtube",
+    "narrative": "data_sale_claim",
+    "coordination_group": "YT-CL-004",
+    "account_id": "SIM-YT-CHANNEL-011"
+  },
+  "SIM-YT-15739b4043102f92": {
+    "platform": "youtube",
+    "narrative": "data_sale_claim",
+    "coordination_group": "YT-CL-004",
+    "account_id": "SIM-YT-CHANNEL-012"
+  },
+  "SIM-YT-48cd0704c9952554": {
+    "platform": "youtube",
+    "narrative": "data_sale_claim",
+    "coordination_group": "YT-CL-004",
+    "account_id": "SIM-YT-CHANNEL-010"
+  },
+  "SIM-YT-1f1b0654f5990d1a": {
+    "platform": "youtube",
+    "narrative": "data_sale_claim",
+    "coordination_group": "YT-CL-004",
+    "account_id": "SIM-YT-CHANNEL-011"
+  },
+  "SIM-YT-f242e3c6f5e93414": {
+    "platform": "youtube",
+    "narrative": "data_sale_claim",
+    "coordination_group": "YT-CL-004",
+    "account_id": "SIM-YT-CHANNEL-012"
+  },
+  "SIM-YT-5b6a6ac1b0456f41": {
+    "platform": "youtube",
+    "narrative": "data_sale_claim",
+    "coordination_group": "YT-CL-004",
+    "account_id": "SIM-YT-CHANNEL-010"
+  },
+  "SIM-YT-6967954fc48172be": {
+    "platform": "youtube",
+    "narrative": "data_sale_claim",
+    "coordination_group": "YT-CL-004",
+    "account_id": "SIM-YT-CHANNEL-011"
+  },
+  "SIM-YT-ce10330ac53eabb1": {
+    "platform": "youtube",
+    "narrative": "data_sale_claim",
+    "coordination_group": "YT-CL-004",
+    "account_id": "SIM-YT-CHANNEL-012"
+  },
+  "SIM-YT-5f039d9e4e3eda91": {
+    "platform": "youtube",
+    "narrative": "data_sale_claim",
+    "coordination_group": "YT-CL-004",
+    "account_id": "SIM-YT-CHANNEL-010"
+  },
+  "SIM-YT-5559bbb7af5f099f": {
+    "platform": "youtube",
+    "narrative": "data_sale_claim",
+    "coordination_group": "YT-CL-004",
+    "account_id": "SIM-YT-CHANNEL-011"
+  },
+  "SIM-YT-58cd56ddf35dace6": {
+    "platform": "youtube",
+    "narrative": "credential_compromise",
+    "coordination_group": null,
+    "account_id": "SIM-YT-CHANNEL-014"
+  },
+  "SIM-YT-dd201ebab0b6413a": {
+    "platform": "youtube",
+    "narrative": "verification_and_response",
+    "coordination_group": null,
+    "account_id": "SIM-YT-CHANNEL-014"
+  },
+  "SIM-YT-d4923a33e7679de3": {
+    "platform": "youtube",
+    "narrative": "credential_compromise",
+    "coordination_group": null,
+    "account_id": "SIM-YT-CHANNEL-018"
+  },
+  "SIM-YT-de6482ff19c9ec5d": {
+    "platform": "youtube",
+    "narrative": "customer_data_leak",
+    "coordination_group": null,
+    "account_id": "SIM-YT-CHANNEL-016"
+  },
+  "SIM-YT-0d97a9f8ea976c58": {
+    "platform": "youtube",
+    "narrative": "verification_and_response",
+    "coordination_group": null,
+    "account_id": "SIM-YT-CHANNEL-013"
+  },
+  "SIM-YT-a6e638b49ec09743": {
+    "platform": "youtube",
+    "narrative": "customer_data_leak",
+    "coordination_group": null,
+    "account_id": "SIM-YT-CHANNEL-015"
+  },
+  "SIM-YT-83668a954dd6561b": {
+    "platform": "youtube",
+    "narrative": "data_sale_claim",
+    "coordination_group": null,
+    "account_id": "SIM-YT-CHANNEL-016"
+  },
+  "SIM-YT-0375936cc00cd9c5": {
+    "platform": "youtube",
+    "narrative": "credential_compromise",
+    "coordination_group": null,
+    "account_id": "SIM-YT-CHANNEL-016"
+  },
+  "SIM-YT-31ea6fb2669e4732": {
+    "platform": "youtube",
+    "narrative": "data_sale_claim",
+    "coordination_group": null,
+    "account_id": "SIM-YT-CHANNEL-020"
+  },
+  "SIM-YT-c8db7fab1bc49aac": {
+    "platform": "youtube",
+    "narrative": "customer_data_leak",
+    "coordination_group": null,
+    "account_id": "SIM-YT-CHANNEL-015"
+  },
+  "SIM-YT-b067d2da1a94d358": {
+    "platform": "youtube",
+    "narrative": "customer_reaction",
+    "coordination_group": null,
+    "account_id": "SIM-YT-CHANNEL-018"
+  },
+  "SIM-YT-8828c7570308400b": {
+    "platform": "youtube",
+    "narrative": "credential_compromise",
+    "coordination_group": null,
+    "account_id": "SIM-YT-CHANNEL-015"
+  },
+  "SIM-YT-9ec7690fd895f661": {
+    "platform": "youtube",
+    "narrative": "data_sale_claim",
+    "coordination_group": null,
+    "account_id": "SIM-YT-CHANNEL-016"
+  },
+  "SIM-YT-377abca59395a9ab": {
+    "platform": "youtube",
+    "narrative": "customer_data_leak",
+    "coordination_group": null,
+    "account_id": "SIM-YT-CHANNEL-018"
+  },
+  "SIM-YT-0e4184982711049e": {
+    "platform": "youtube",
+    "narrative": "data_breach_claim",
+    "coordination_group": null,
+    "account_id": "SIM-YT-CHANNEL-018"
+  },
+  "SIM-YT-94683510947f500c": {
+    "platform": "youtube",
+    "narrative": "verification_and_response",
+    "coordination_group": null,
+    "account_id": "SIM-YT-CHANNEL-020"
+  },
+  "SIM-YT-12eed08ed41c9193": {
+    "platform": "youtube",
+    "narrative": "data_breach_claim",
+    "coordination_group": null,
+    "account_id": "SIM-YT-CHANNEL-014"
+  },
+  "SIM-YT-34231d25891000cd": {
+    "platform": "youtube",
+    "narrative": "data_breach_claim",
+    "coordination_group": null,
+    "account_id": "SIM-YT-CHANNEL-019"
+  },
+  "SIM-YT-97189e83a5be790d": {
+    "platform": "youtube",
+    "narrative": "data_sale_claim",
+    "coordination_group": null,
+    "account_id": "SIM-YT-CHANNEL-016"
+  },
+  "SIM-YT-03cf244d697f4935": {
+    "platform": "youtube",
+    "narrative": "customer_reaction",
+    "coordination_group": null,
+    "account_id": "SIM-YT-CHANNEL-020"
+  },
+  "SIM-YT-862da527d79a4e0d": {
+    "platform": "youtube",
+    "narrative": "credential_compromise",
+    "coordination_group": null,
+    "account_id": "SIM-YT-CHANNEL-015"
+  },
+  "SIM-YT-c26472762571f7f1": {
+    "platform": "youtube",
+    "narrative": "customer_data_leak",
+    "coordination_group": null,
+    "account_id": "SIM-YT-CHANNEL-019"
+  },
+  "SIM-YT-c67550b1f2ef2525": {
+    "platform": "youtube",
+    "narrative": "data_sale_claim",
+    "coordination_group": null,
+    "account_id": "SIM-YT-CHANNEL-013"
+  },
+  "SIM-YT-22f761fd3cf207df": {
+    "platform": "youtube",
+    "narrative": "credential_compromise",
+    "coordination_group": null,
+    "account_id": "SIM-YT-CHANNEL-013"
+  },
+  "SIM-YT-88dc6370d0652b3d": {
+    "platform": "youtube",
+    "narrative": "customer_reaction",
+    "coordination_group": null,
+    "account_id": "SIM-YT-CHANNEL-014"
+  },
+  "SIM-YT-6ab8046af7095c9d": {
+    "platform": "youtube",
+    "narrative": "verification_and_response",
+    "coordination_group": null,
+    "account_id": "SIM-YT-CHANNEL-018"
+  },
+  "SIM-YT-1d96ed0e2a3c9ec5": {
+    "platform": "youtube",
+    "narrative": "data_breach_claim",
+    "coordination_group": null,
+    "account_id": "SIM-YT-CHANNEL-015"
+  },
+  "SIM-YT-1831f3f995b23932": {
+    "platform": "youtube",
+    "narrative": "data_breach_claim",
+    "coordination_group": null,
+    "account_id": "SIM-YT-CHANNEL-016"
+  },
+  "SIM-YT-7ad4f0dc608c3549": {
+    "platform": "youtube",
+    "narrative": "credential_compromise",
+    "coordination_group": null,
+    "account_id": "SIM-YT-CHANNEL-020"
+  },
+  "SIM-YT-8e81bd2f2bc83d85": {
+    "platform": "youtube",
+    "narrative": "verification_and_response",
+    "coordination_group": null,
+    "account_id": "SIM-YT-CHANNEL-013"
+  },
+  "SIM-YT-b291119524967e80": {
+    "platform": "youtube",
+    "narrative": "verification_and_response",
+    "coordination_group": null,
+    "account_id": "SIM-YT-CHANNEL-019"
+  },
+  "SIM-YT-39a18715c06005dd": {
+    "platform": "youtube",
+    "narrative": "credential_compromise",
+    "coordination_group": null,
+    "account_id": "SIM-YT-CHANNEL-020"
+  },
+  "SIM-YT-323e523078d6035b": {
+    "platform": "youtube",
+    "narrative": "data_sale_claim",
+    "coordination_group": null,
+    "account_id": "SIM-YT-CHANNEL-014"
+  },
+  "SIM-YT-28feae66cb547d73": {
+    "platform": "youtube",
+    "narrative": "data_breach_claim",
+    "coordination_group": null,
+    "account_id": "SIM-YT-CHANNEL-014"
+  },
+  "SIM-YT-4fbd04acab3bfb21": {
+    "platform": "youtube",
+    "narrative": "customer_data_leak",
+    "coordination_group": null,
+    "account_id": "SIM-YT-CHANNEL-019"
+  },
+  "SIM-YT-deb9b1e7fb60e1ee": {
+    "platform": "youtube",
+    "narrative": "customer_reaction",
+    "coordination_group": null,
+    "account_id": "SIM-YT-CHANNEL-018"
+  },
+  "SIM-YT-87083fd816bbe2f7": {
+    "platform": "youtube",
+    "narrative": "credential_compromise",
+    "coordination_group": null,
+    "account_id": "SIM-YT-CHANNEL-019"
+  },
+  "SIM-YT-2235ea95cd683e9b": {
+    "platform": "youtube",
+    "narrative": "data_breach_claim",
+    "coordination_group": null,
+    "account_id": "SIM-YT-CHANNEL-020"
+  },
+  "SIM-YT-6eeaadc404355a3a": {
+    "platform": "youtube",
+    "narrative": "data_sale_claim",
+    "coordination_group": null,
+    "account_id": "SIM-YT-CHANNEL-018"
+  },
+  "SIM-YT-1b8e5a7d7ed1fc46": {
+    "platform": "youtube",
+    "narrative": "credential_compromise",
+    "coordination_group": null,
+    "account_id": "SIM-YT-CHANNEL-020"
+  },
+  "SIM-YT-2b2ee289f5886284": {
+    "platform": "youtube",
+    "narrative": "data_sale_claim",
+    "coordination_group": null,
+    "account_id": "SIM-YT-CHANNEL-018"
+  },
+  "SIM-YT-dc5613f55f178922": {
+    "platform": "youtube",
+    "narrative": "data_sale_claim",
+    "coordination_group": null,
+    "account_id": "SIM-YT-CHANNEL-015"
+  },
+  "SIM-YT-6d003f7b5db83dc4": {
+    "platform": "youtube",
+    "narrative": "verification_and_response",
+    "coordination_group": null,
+    "account_id": "SIM-YT-CHANNEL-017"
+  },
+  "SIM-YT-affc7aa222aa2bd2": {
+    "platform": "youtube",
+    "narrative": "customer_data_leak",
+    "coordination_group": null,
+    "account_id": "SIM-YT-CHANNEL-020"
+  },
+  "SIM-YT-73f349b375239a4b": {
+    "platform": "youtube",
+    "narrative": "data_breach_claim",
+    "coordination_group": null,
+    "account_id": "SIM-YT-CHANNEL-020"
+  },
+  "SIM-YT-c36217531950484a": {
+    "platform": "youtube",
+    "narrative": "credential_compromise",
+    "coordination_group": null,
+    "account_id": "SIM-YT-CHANNEL-017"
+  },
+  "SIM-YT-0f1dde0253be9972": {
+    "platform": "youtube",
+    "narrative": "customer_data_leak",
+    "coordination_group": null,
+    "account_id": "SIM-YT-CHANNEL-014"
+  },
+  "SIM-YT-49f47e1bae957217": {
+    "platform": "youtube",
+    "narrative": "data_sale_claim",
+    "coordination_group": null,
+    "account_id": "SIM-YT-CHANNEL-018"
+  },
+  "SIM-YT-6f74e51c0ca0804b": {
+    "platform": "youtube",
+    "narrative": "verification_and_response",
+    "coordination_group": null,
+    "account_id": "SIM-YT-CHANNEL-019"
+  },
+  "SIM-YT-47174ccd9b1069ad": {
+    "platform": "youtube",
+    "narrative": "customer_reaction",
+    "coordination_group": null,
+    "account_id": "SIM-YT-CHANNEL-019"
+  },
+  "SIM-YT-09d233da04b1ba36": {
+    "platform": "youtube",
+    "narrative": "data_sale_claim",
+    "coordination_group": null,
+    "account_id": "SIM-YT-CHANNEL-020"
+  },
+  "SIM-YT-8c8a5c25b4696e0f": {
+    "platform": "youtube",
+    "narrative": "customer_data_leak",
+    "coordination_group": null,
+    "account_id": "SIM-YT-CHANNEL-015"
+  },
+  "SIM-YT-a35cc13843c10a0c": {
+    "platform": "youtube",
+    "narrative": "credential_compromise",
+    "coordination_group": null,
+    "account_id": "SIM-YT-CHANNEL-015"
+  },
+  "SIM-YT-372ef4864e00a543": {
+    "platform": "youtube",
+    "narrative": "customer_reaction",
+    "coordination_group": null,
+    "account_id": "SIM-YT-CHANNEL-018"
+  },
+  "SIM-YT-a2f74654f603c029": {
+    "platform": "youtube",
+    "narrative": "customer_data_leak",
+    "coordination_group": null,
+    "account_id": "SIM-YT-CHANNEL-017"
+  },
+  "SIM-YT-fdf742419015fb65": {
+    "platform": "youtube",
+    "narrative": "customer_reaction",
+    "coordination_group": null,
+    "account_id": "SIM-YT-CHANNEL-015"
+  },
+  "SIM-YT-51a0399fd615e8c0": {
+    "platform": "youtube",
+    "narrative": "customer_reaction",
+    "coordination_group": null,
+    "account_id": "SIM-YT-CHANNEL-018"
+  },
+  "SIM-YT-c4aa893f92c38257": {
+    "platform": "youtube",
+    "narrative": "verification_and_response",
+    "coordination_group": null,
+    "account_id": "SIM-YT-CHANNEL-017"
+  },
+  "SIM-YT-45b4049b1d2e5bfd": {
+    "platform": "youtube",
+    "narrative": "data_sale_claim",
+    "coordination_group": null,
+    "account_id": "SIM-YT-CHANNEL-013"
+  },
+  "SIM-YT-af64936a23cd463d": {
+    "platform": "youtube",
+    "narrative": "data_sale_claim",
+    "coordination_group": null,
+    "account_id": "SIM-YT-CHANNEL-017"
+  },
+  "SIM-YT-5491b201b025fb6f": {
+    "platform": "youtube",
+    "narrative": "customer_data_leak",
+    "coordination_group": null,
+    "account_id": "SIM-YT-CHANNEL-013"
+  },
+  "SIM-YT-ccdf5db38fba6984": {
+    "platform": "youtube",
+    "narrative": "customer_reaction",
+    "coordination_group": null,
+    "account_id": "SIM-YT-CHANNEL-018"
+  },
+  "SIM-YT-f7f830a7fa273b7f": {
+    "platform": "youtube",
+    "narrative": "data_sale_claim",
+    "coordination_group": null,
+    "account_id": "SIM-YT-CHANNEL-018"
+  },
+  "SIM-YT-8a1c01b0a1a76d0b": {
+    "platform": "youtube",
+    "narrative": "customer_data_leak",
+    "coordination_group": null,
+    "account_id": "SIM-YT-CHANNEL-018"
+  },
+  "SIM-YT-518be82ab411e7da": {
+    "platform": "youtube",
+    "narrative": "data_breach_claim",
+    "coordination_group": null,
+    "account_id": "SIM-YT-CHANNEL-015"
+  },
+  "SIM-YT-84f7974b76691979": {
+    "platform": "youtube",
+    "narrative": "customer_data_leak",
+    "coordination_group": null,
+    "account_id": "SIM-YT-CHANNEL-016"
+  },
+  "SIM-YT-939a915c1c8f98fd": {
+    "platform": "youtube",
+    "narrative": "data_sale_claim",
+    "coordination_group": null,
+    "account_id": "SIM-YT-CHANNEL-020"
+  },
+  "SIM-YT-88c492e01123f6cb": {
+    "platform": "youtube",
+    "narrative": "customer_reaction",
+    "coordination_group": null,
+    "account_id": "SIM-YT-CHANNEL-019"
+  },
+  "SIM-YT-bc7c65046963f0e8": {
+    "platform": "youtube",
+    "narrative": "data_breach_claim",
+    "coordination_group": null,
+    "account_id": "SIM-YT-CHANNEL-013"
+  },
+  "SIM-YT-8547c70a5f759eb6": {
+    "platform": "youtube",
+    "narrative": "credential_compromise",
+    "coordination_group": null,
+    "account_id": "SIM-YT-CHANNEL-020"
+  },
+  "SIM-YT-8258c5baff0377b1": {
+    "platform": "youtube",
+    "narrative": "verification_and_response",
+    "coordination_group": null,
+    "account_id": "SIM-YT-CHANNEL-017"
+  },
+  "SIM-YT-fe2273fba500c426": {
+    "platform": "youtube",
+    "narrative": "customer_reaction",
+    "coordination_group": null,
+    "account_id": "SIM-YT-CHANNEL-013"
+  },
+  "SIM-YT-e170de98c42e57d0": {
+    "platform": "youtube",
+    "narrative": "data_sale_claim",
+    "coordination_group": null,
+    "account_id": "SIM-YT-CHANNEL-014"
+  },
+  "SIM-YT-3760831416925e88": {
+    "platform": "youtube",
+    "narrative": "customer_data_leak",
+    "coordination_group": null,
+    "account_id": "SIM-YT-CHANNEL-014"
+  },
+  "SIM-YT-32a2141687446ea1": {
+    "platform": "youtube",
+    "narrative": "customer_data_leak",
+    "coordination_group": null,
+    "account_id": "SIM-YT-CHANNEL-018"
+  },
+  "SIM-YT-b541bb6365b64f5d": {
+    "platform": "youtube",
+    "narrative": "data_breach_claim",
+    "coordination_group": null,
+    "account_id": "SIM-YT-CHANNEL-013"
+  },
+  "SIM-YT-08cba05352ca08df": {
+    "platform": "youtube",
+    "narrative": "customer_reaction",
+    "coordination_group": null,
+    "account_id": "SIM-YT-CHANNEL-015"
+  },
+  "SIM-YT-945b3a5aed39c2d1": {
+    "platform": "youtube",
+    "narrative": "data_sale_claim",
+    "coordination_group": null,
+    "account_id": "SIM-YT-CHANNEL-015"
+  },
+  "SIM-YT-9b22e74e626c4e4c": {
+    "platform": "youtube",
+    "narrative": "verification_and_response",
+    "coordination_group": null,
+    "account_id": "SIM-YT-CHANNEL-020"
+  },
+  "SIM-YT-c8762be8d675dd31": {
+    "platform": "youtube",
+    "narrative": "verification_and_response",
+    "coordination_group": null,
+    "account_id": "SIM-YT-CHANNEL-018"
+  },
+  "SIM-YT-444f0f54052ccef4": {
+    "platform": "youtube",
+    "narrative": "customer_reaction",
+    "coordination_group": null,
+    "account_id": "SIM-YT-CHANNEL-013"
+  },
+  "SIM-YT-d55116385281fbeb": {
+    "platform": "youtube",
+    "narrative": "customer_reaction",
+    "coordination_group": null,
+    "account_id": "SIM-YT-CHANNEL-013"
+  },
+  "SIM-YT-089ba9d439b22d36": {
+    "platform": "youtube",
+    "narrative": "customer_data_leak",
+    "coordination_group": null,
+    "account_id": "SIM-YT-CHANNEL-019"
+  },
+  "SIM-YT-654056fc39b86359": {
+    "platform": "youtube",
+    "narrative": "data_breach_claim",
+    "coordination_group": null,
+    "account_id": "SIM-YT-CHANNEL-016"
+  },
+  "SIM-YT-d14e8a8be1801c19": {
+    "platform": "youtube",
+    "narrative": "data_sale_claim",
+    "coordination_group": null,
+    "account_id": "SIM-YT-CHANNEL-016"
+  },
+  "SIM-YT-0098a227ec31b1d1": {
+    "platform": "youtube",
+    "narrative": "customer_reaction",
+    "coordination_group": null,
+    "account_id": "SIM-YT-CHANNEL-016"
+  },
+  "SIM-YT-380237b63b8586e7": {
+    "platform": "youtube",
+    "narrative": "data_sale_claim",
+    "coordination_group": null,
+    "account_id": "SIM-YT-CHANNEL-015"
+  },
+  "SIM-YT-91e19a6f2f2d0d64": {
+    "platform": "youtube",
+    "narrative": "customer_reaction",
+    "coordination_group": null,
+    "account_id": "SIM-YT-CHANNEL-017"
+  },
+  "SIM-YT-a18ea4612265c1c6": {
+    "platform": "youtube",
+    "narrative": "customer_data_leak",
+    "coordination_group": null,
+    "account_id": "SIM-YT-CHANNEL-017"
+  },
+  "SIM-YT-857d72832a18ee5f": {
+    "platform": "youtube",
+    "narrative": "credential_compromise",
+    "coordination_group": null,
+    "account_id": "SIM-YT-CHANNEL-020"
+  },
+  "SIM-YT-833eea6a9aa9da7e": {
+    "platform": "youtube",
+    "narrative": "data_breach_claim",
+    "coordination_group": null,
+    "account_id": "SIM-YT-CHANNEL-017"
+  },
+  "SIM-YT-faf22c70e7fb4228": {
+    "platform": "youtube",
+    "narrative": "credential_compromise",
+    "coordination_group": null,
+    "account_id": "SIM-YT-CHANNEL-013"
+  },
+  "SIM-YT-b70d1a49b85ec0b8": {
+    "platform": "youtube",
+    "narrative": "verification_and_response",
+    "coordination_group": null,
+    "account_id": "SIM-YT-CHANNEL-017"
+  },
+  "SIM-YT-ec00a0df74623354": {
+    "platform": "youtube",
+    "narrative": "customer_data_leak",
+    "coordination_group": null,
+    "account_id": "SIM-YT-CHANNEL-017"
+  },
+  "SIM-YT-cca773ed463e5918": {
+    "platform": "youtube",
+    "narrative": "verification_and_response",
+    "coordination_group": null,
+    "account_id": "SIM-YT-CHANNEL-016"
+  },
+  "SIM-YT-7baa00db064e965f": {
+    "platform": "youtube",
+    "narrative": "data_breach_claim",
+    "coordination_group": null,
+    "account_id": "SIM-YT-CHANNEL-020"
+  },
+  "SIM-YT-38a17f2cc5e683f5": {
+    "platform": "youtube",
+    "narrative": "data_sale_claim",
+    "coordination_group": null,
+    "account_id": "SIM-YT-CHANNEL-020"
+  },
+  "SIM-YT-1770da9fd0716e33": {
+    "platform": "youtube",
+    "narrative": "data_breach_claim",
+    "coordination_group": null,
+    "account_id": "SIM-YT-CHANNEL-013"
+  },
+  "SIM-YT-b229374e13a0b6e5": {
+    "platform": "youtube",
+    "narrative": "data_breach_claim",
+    "coordination_group": null,
+    "account_id": "SIM-YT-CHANNEL-015"
+  },
+  "SIM-YT-bcbb076ee155a666": {
+    "platform": "youtube",
+    "narrative": "data_breach_claim",
+    "coordination_group": null,
+    "account_id": "SIM-YT-CHANNEL-017"
+  },
+  "SIM-YT-64c79967d05dad59": {
+    "platform": "youtube",
+    "narrative": "credential_compromise",
+    "coordination_group": null,
+    "account_id": "SIM-YT-CHANNEL-018"
+  },
+  "SIM-YT-cc0b6138b9d0432f": {
+    "platform": "youtube",
+    "narrative": "customer_reaction",
+    "coordination_group": null,
+    "account_id": "SIM-YT-CHANNEL-015"
+  },
+  "SIM-YT-b730206f804dce7f": {
+    "platform": "youtube",
+    "narrative": "verification_and_response",
+    "coordination_group": null,
+    "account_id": "SIM-YT-CHANNEL-015"
+  },
+  "SIM-YT-8d84829af9fc7644": {
+    "platform": "youtube",
+    "narrative": "credential_compromise",
+    "coordination_group": null,
+    "account_id": "SIM-YT-CHANNEL-018"
+  },
+  "SIM-YT-0df5920bedbb14e2": {
+    "platform": "youtube",
+    "narrative": "data_sale_claim",
+    "coordination_group": null,
+    "account_id": "SIM-YT-CHANNEL-019"
+  },
+  "SIM-YT-c4f71ad62f17c3d0": {
+    "platform": "youtube",
+    "narrative": "customer_data_leak",
+    "coordination_group": null,
+    "account_id": "SIM-YT-CHANNEL-014"
+  },
+  "SIM-YT-80eeab0baff1229a": {
+    "platform": "youtube",
+    "narrative": "data_sale_claim",
+    "coordination_group": null,
+    "account_id": "SIM-YT-CHANNEL-017"
+  },
+  "SIM-YT-8bbf573761157bfc": {
+    "platform": "youtube",
+    "narrative": "credential_compromise",
+    "coordination_group": null,
+    "account_id": "SIM-YT-CHANNEL-013"
+  },
+  "SIM-YT-9eef227a1577f140": {
+    "platform": "youtube",
+    "narrative": "data_sale_claim",
+    "coordination_group": null,
+    "account_id": "SIM-YT-CHANNEL-014"
+  },
+  "SIM-YT-088e81092163a59d": {
+    "platform": "youtube",
+    "narrative": "verification_and_response",
+    "coordination_group": null,
+    "account_id": "SIM-YT-CHANNEL-017"
+  },
+  "SIM-YT-3999ca48bc2372d3": {
+    "platform": "youtube",
+    "narrative": "customer_data_leak",
+    "coordination_group": null,
+    "account_id": "SIM-YT-CHANNEL-016"
+  },
+  "SIM-YT-ae93abfcef4f67d7": {
+    "platform": "youtube",
+    "narrative": "data_sale_claim",
+    "coordination_group": null,
+    "account_id": "SIM-YT-CHANNEL-018"
+  },
+  "SIM-YT-2ccabc101e909648": {
+    "platform": "youtube",
+    "narrative": "customer_data_leak",
+    "coordination_group": null,
+    "account_id": "SIM-YT-CHANNEL-016"
+  },
+  "SIM-YT-d2511d4e846c4b22": {
+    "platform": "youtube",
+    "narrative": "data_breach_claim",
+    "coordination_group": null,
+    "account_id": "SIM-YT-CHANNEL-018"
+  },
+  "SIM-YT-f89bfe5151dac30c": {
+    "platform": "youtube",
+    "narrative": "customer_data_leak",
+    "coordination_group": null,
+    "account_id": "SIM-YT-CHANNEL-015"
+  },
+  "SIM-YT-d4cf773a9f187d83": {
+    "platform": "youtube",
+    "narrative": "verification_and_response",
+    "coordination_group": null,
+    "account_id": "SIM-YT-CHANNEL-016"
+  },
+  "SIM-YT-8ba173f8b080b617": {
+    "platform": "youtube",
+    "narrative": "data_sale_claim",
+    "coordination_group": null,
+    "account_id": "SIM-YT-CHANNEL-013"
+  },
+  "SIM-YT-d071a7ebea93bb07": {
+    "platform": "youtube",
+    "narrative": "customer_reaction",
+    "coordination_group": null,
+    "account_id": "SIM-YT-CHANNEL-013"
+  },
+  "SIM-YT-6b71ab1b4be658bf": {
+    "platform": "youtube",
+    "narrative": "verification_and_response",
+    "coordination_group": null,
+    "account_id": "SIM-YT-CHANNEL-013"
+  },
+  "SIM-YT-18b8bf2cde9f7f64": {
+    "platform": "youtube",
+    "narrative": "customer_reaction",
+    "coordination_group": null,
+    "account_id": "SIM-YT-CHANNEL-014"
+  }
+}

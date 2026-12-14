@@ -1,0 +1,159 @@
+{
+  "dataset": "SocialWatch local CV holdout",
+  "source": "Existing local originals; variants generated locally",
+  "label_definition": "Positive: two image files originate from the same source photograph. Negative: files originate from different source photographs. Similar-subject negatives should be manually reviewed and tagged separately in a future hard-negative set.",
+  "original_image_count": 28,
+  "image_file_count": 84,
+  "source_image_groups": {
+    "SRC001": [
+      "CVIMG0001",
+      "CVIMG0002",
+      "CVIMG0003"
+    ],
+    "SRC002": [
+      "CVIMG0004",
+      "CVIMG0005",
+      "CVIMG0006"
+    ],
+    "SRC003": [
+      "CVIMG0007",
+      "CVIMG0008",
+      "CVIMG0009"
+    ],
+    "SRC004": [
+      "CVIMG0010",
+      "CVIMG0011",
+      "CVIMG0012"
+    ],
+    "SRC005": [
+      "CVIMG0013",
+      "CVIMG0014",
+      "CVIMG0015"
+    ],
+    "SRC006": [
+      "CVIMG0016",
+      "CVIMG0017",
+      "CVIMG0018"
+    ],
+    "SRC007": [
+      "CVIMG0019",
+      "CVIMG0020",
+      "CVIMG0021"
+    ],
+    "SRC008": [
+      "CVIMG0022",
+      "CVIMG0023",
+      "CVIMG0024"
+    ],
+    "SRC009": [
+      "CVIMG0025",
+      "CVIMG0026",
+      "CVIMG0027"
+    ],
+    "SRC010": [
+      "CVIMG0028",
+      "CVIMG0029",
+      "CVIMG0030"
+    ],
+    "SRC011": [
+      "CVIMG0031",
+      "CVIMG0032",
+      "CVIMG0033"
+    ],
+    "SRC012": [
+      "CVIMG0034",
+      "CVIMG0035",
+      "CVIMG0036"
+    ],
+    "SRC013": [
+      "CVIMG0037",
+      "CVIMG0038",
+      "CVIMG0039"
+    ],
+    "SRC014": [
+      "CVIMG0040",
+      "CVIMG0041",
+      "CVIMG0042"
+    ],
+    "SRC015": [
+      "CVIMG0043",
+      "CVIMG0044",
+      "CVIMG0045"
+    ],
+    "SRC016": [
+      "CVIMG0046",
+      "CVIMG0047",
+      "CVIMG0048"
+    ],
+    "SRC017": [
+      "CVIMG0049",
+      "CVIMG0050",
+      "CVIMG0051"
+    ],
+    "SRC018": [
+      "CVIMG0052",
+      "CVIMG0053",
+      "CVIMG0054"
+    ],
+    "SRC019": [
+      "CVIMG0055",
+      "CVIMG0056",
+      "CVIMG0057"
+    ],
+    "SRC020": [
+      "CVIMG0058",
+      "CVIMG0059",
+      "CVIMG0060"
+    ],
+    "SRC021": [
+      "CVIMG0061",
+      "CVIMG0062",
+      "CVIMG0063"
+    ],
+    "SRC022": [
+      "CVIMG0064",
+      "CVIMG0065",
+      "CVIMG0066"
+    ],
+    "SRC023": [
+      "CVIMG0067",
+      "CVIMG0068",
+      "CVIMG0069"
+    ],
+    "SRC024": [
+      "CVIMG0070",
+      "CVIMG0071",
+      "CVIMG0072"
+    ],
+    "SRC025": [
+      "CVIMG0073",
+      "CVIMG0074",
+      "CVIMG0075"
+    ],
+    "SRC026": [
+      "CVIMG0076",
+      "CVIMG0077",
+      "CVIMG0078"
+    ],
+    "SRC027": [
+      "CVIMG0079",
+      "CVIMG0080",
+      "CVIMG0081"
+    ],
+    "SRC028": [
+      "CVIMG0082",
+      "CVIMG0083",
+      "CVIMG0084"
+    ]
+  },
+  "positive_pair_count": 84,
+  "negative_pair_count": 3402,
+  "total_pair_count": 3486,
+  "errors": [],
+  "notes": [
+    "Each manifest row has a unique synthetic account_id so the current cross-account comparison engine evaluates every pair.",
+    "These synthetic account IDs are for evaluation only, not real social-media accounts.",
+    "Ground truth is based on source-image lineage, not visual similarity scores.",
+    "The dataset is a controlled pilot and is not a real-world performance benchmark."
+  ]
+}

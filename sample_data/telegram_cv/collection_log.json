@@ -1,0 +1,86 @@
+{
+  "project": "SocialWatch",
+  "module": "Telegram CV Image Collection",
+  "started_at": "2026-12-12T14:02:35.222065+00:00",
+  "completed_at": "2026-12-12T14:25:33.140032+00:00",
+  "session_name": "socialwatch_cv_session",
+  "message_limit_per_channel": 200,
+  "channels_requested": [
+    "IntCyberDigest",
+    "visual_hedonist",
+    "techcrunchcom",
+    "ieofficial",
+    "SamMobileNews"
+  ],
+  "total_images_downloaded": 939,
+  "manifest_path": "D:\\SocialWatch\\sample_data\\telegram_cv\\image_manifest.csv",
+  "image_directory": "D:\\SocialWatch\\sample_data\\telegram_cv\\images",
+  "channels": [
+    {
+      "channel_input": "IntCyberDigest",
+      "channel_id": "3670461498",
+      "channel_title": "International Cyber Digest",
+      "username": "IntCyberDigest",
+      "messages_examined": 200,
+      "image_messages_found": 196,
+      "images_downloaded": 196,
+      "download_errors": 0,
+      "status": "completed",
+      "errors": []
+    },
+    {
+      "channel_input": "visual_hedonist",
+      "channel_id": "1577721748",
+      "channel_title": "Visual Hedonist",
+      "username": "visual_hedonist",
+      "messages_examined": 200,
+      "image_messages_found": 176,
+      "images_downloaded": 176,
+      "download_errors": 0,
+      "status": "completed",
+      "errors": []
+    },
+    {
+      "channel_input": "techcrunchcom",
+      "channel_id": "1375161109",
+      "channel_title": "TechCrunch",
+      "username": "techcrunchcom",
+      "messages_examined": 200,
+      "image_messages_found": 200,
+      "images_downloaded": 200,
+      "download_errors": 0,
+      "status": "completed",
+      "errors": []
+    },
+    {
+      "channel_input": "ieofficial",
+      "channel_id": "1153370542",
+      "channel_title": "Interesting Engineering",
+      "username": "ieofficial",
+      "messages_examined": 200,
+      "image_messages_found": 168,
+      "images_downloaded": 168,
+      "download_errors": 0,
+      "status": "completed",
+      "errors": []
+    },
+    {
+      "channel_input": "SamMobileNews",
+      "channel_id": "1348259519",
+      "channel_title": "SamMobile.com - Samsung News! #TeamSAMSUNG #TeamGALAXY",
+      "username": "SamMobileNews",
+      "messages_examined": 200,
+      "image_messages_found": 199,
+      "images_downloaded": 199,
+      "download_errors": 0,
+      "status": "completed",
+      "errors": []
+    }
+  ],
+  "notes": [
+    "Images are downloaded without intentional re-encoding.",
+    "Channel IDs are used as account_id so the CV engine compares images across channels and excludes within-channel pairs.",
+    "Live Telegram data has no automatic ground truth; manually label pairs before calculating accuracy metrics.",
+    "Respect Telegram rate limits, channel access restrictions, privacy, and content rights."
+  ]
+}

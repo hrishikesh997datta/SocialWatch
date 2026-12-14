@@ -1,0 +1,7 @@
+﻿db_account_id,external_account_id,platform,username,profile_image_path,expected_visual_group,source_type
+61,SW-VISUAL-A,X,account_A,sample_data/images/account_A_original.png,visual_source_1,synthetic
+62,SW-VISUAL-B,Telegram,account_B,sample_data/images/account_B_exact_copy.png,visual_source_1,synthetic
+63,SW-VISUAL-C,YouTube,account_C,sample_data/images/account_C_resized.png,visual_source_1,synthetic
+64,SW-VISUAL-D,X,account_D,sample_data/images/account_D_compressed.jpg,visual_source_1,synthetic
+65,SW-VISUAL-E,Telegram,account_E,sample_data/images/account_E_modified.png,visual_source_1,synthetic
+66,SW-VISUAL-F,YouTube,account_F,sample_data/images/account_F_unrelated.png,unrelated_source_1,synthetic

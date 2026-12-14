@@ -1,0 +1,88 @@
+{
+  "posts": [
+    {
+      "platform": "telegram",
+      "external_post_id": "JSON-TG-001",
+      "username": "cyber_watch_channel",
+      "external_account_id": "JSON-TG-ACC-001",
+      "display_name": "Cyber Watch",
+      "text": "Reports indicate ransomware activity targeting financial institutions.",
+      "published_at": "2026-12-03T10:30:00Z",
+      "likes": 12,
+      "shares": 5,
+      "views": 450,
+      "comments": 3,
+      "language": "en"
+    },
+    {
+      "platform": "telegram",
+      "external_post_id": "JSON-TG-002",
+      "username": "threat_intel_updates",
+      "external_account_id": "JSON-TG-ACC-002",
+      "display_name": "Threat Intel Updates",
+      "text": "A phishing campaign is reportedly distributing malicious attachments.",
+      "published_at": "2026-12-05T12:15:00Z",
+      "likes": 8,
+      "shares": 4,
+      "views": 320,
+      "comments": 2,
+      "language": "en"
+    },
+    {
+      "platform": "x",
+      "external_post_id": "JSON-X-001",
+      "username": "sim_cyber_user01",
+      "external_account_id": "JSON-X-ACC-001",
+      "display_name": "Cyber Researcher",
+      "text": "A discussion about a possible customer data breach is gaining attention.",
+      "published_at": "2026-12-07T09:00:00Z",
+      "likes": 45,
+      "shares": 18,
+      "views": 1200,
+      "comments": 9,
+      "language": "en"
+    },
+    {
+      "platform": "x",
+      "external_post_id": "JSON-X-002",
+      "username": "sim_threat_monitor",
+      "external_account_id": "JSON-X-ACC-002",
+      "display_name": "Threat Monitor",
+      "text": "Security teams are monitoring suspicious credential leak discussions.",
+      "published_at": "2026-12-09T14:20:00Z",
+      "likes": 31,
+      "shares": 11,
+      "views": 900,
+      "comments": 6,
+      "language": "en"
+    },
+    {
+      "platform": "youtube",
+      "external_post_id": "JSON-YT-001",
+      "username": "sim_security_channel",
+      "external_account_id": "JSON-YT-ACC-001",
+      "display_name": "Security Analysis",
+      "text": "An analysis of ransomware threats and their impact on financial services.",
+      "published_at": "2026-12-10T11:00:00Z",
+      "likes": 110,
+      "shares": 20,
+      "views": 3500,
+      "comments": 25,
+      "language": "en"
+    },
+    {
+      "platform": "youtube",
+      "external_post_id": "JSON-YT-002",
+      "username": "sim_cyber_awareness",
+      "external_account_id": "JSON-YT-ACC-002",
+      "display_name": "Cyber Awareness",
+      "text": "Understanding phishing attacks, credential theft and online fraud.",
+      "published_at": "2026-12-12T16:45:00Z",
+      "likes": 85,
+      "shares": 15,
+      "views": 2700,
+      "comments": 17,
+      "language": "en"
+    }
+  ]
+}

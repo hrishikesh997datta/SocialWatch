@@ -1,0 +1,123 @@
+
+[
+  {
+    "id": "UH-001",
+    "text": "Rumours are spreading that Acme Bank may struggle to meet its financial obligations.",
+    "expected_narratives": ["financial_instability"]
+  },
+  {
+    "id": "UH-002",
+    "text": "ABK's ability to withstand another quarter of losses is being questioned by account holders.",
+    "expected_narratives": ["financial_instability"]
+  },
+  {
+    "id": "UH-003",
+    "text": "People are concerned that the institution may not have enough liquid funds to cover its commitments.",
+    "expected_narratives": ["financial_instability"]
+  },
+  {
+    "id": "UH-004",
+    "text": "Online discussions suggest that confidence in Acme Bank's long-term financial health is deteriorating.",
+    "expected_narratives": ["financial_instability"]
+  },
+  {
+    "id": "UH-005",
+    "text": "Group admins are telling Acme Bank customers to close their accounts and shift their balances to another lender.",
+    "expected_narratives": ["withdrawal_panic"]
+  },
+  {
+    "id": "UH-006",
+    "text": "Don't wait for an official announcement. Move your savings away from ABK today.",
+    "expected_narratives": ["withdrawal_panic"]
+  },
+  {
+    "id": "UH-007",
+    "text": "Several posts are urging depositors to cash out before Monday.",
+    "expected_narratives": ["withdrawal_panic"]
+  },
+  {
+    "id": "UH-008",
+    "text": "Account holders are being advised to transfer their funds to a different institution immediately.",
+    "expected_narratives": ["withdrawal_panic"]
+  },
+  {
+    "id": "UH-009",
+    "text": "Mobile banking sessions terminate whenever customers try to approve a payment.",
+    "expected_narratives": ["service_disruption"]
+  },
+  {
+    "id": "UH-010",
+    "text": "The transfer screen never completes and keeps returning users to the application home page.",
+    "expected_narratives": ["service_disruption"]
+  },
+  {
+    "id": "UH-011",
+    "text": "Since dawn, card-to-account transfers have remained stuck in pending status.",
+    "expected_narratives": ["service_disruption"]
+  },
+  {
+    "id": "UH-012",
+    "text": "Customers are repeatedly rejected when trying to authenticate through the bank's web portal.",
+    "expected_narratives": ["service_disruption"]
+  },
+  {
+    "id": "UH-013",
+    "text": "I submitted three case numbers, but nobody from Acme Bank has contacted me.",
+    "expected_narratives": ["customer_support"]
+  },
+  {
+    "id": "UH-014",
+    "text": "ABK's complaint desk keeps closing my case without providing an explanation.",
+    "expected_narratives": ["customer_support"]
+  },
+  {
+    "id": "UH-015",
+    "text": "Does anyone know how to reach a real person about a disputed debit?",
+    "expected_narratives": ["customer_support"]
+  },
+  {
+    "id": "UH-016",
+    "text": "Two weeks after raising the issue, the bank has still not followed up with me.",
+    "expected_narratives": ["customer_support"]
+  },
+  {
+    "id": "UH-017",
+    "text": "Acme Bank's mobile portal rejects transfers, and the complaints team has ignored every escalation.",
+    "expected_narratives": ["service_disruption", "customer_support"]
+  },
+  {
+    "id": "UH-018",
+    "text": "People are moving balances out after repeated outages in ABK's payment channel.",
+    "expected_narratives": ["withdrawal_panic", "service_disruption"]
+  },
+  {
+    "id": "UH-019",
+    "text": "Depositors are nervous about Acme Bank's financial condition, and online groups are urging them to move their funds elsewhere.",
+    "expected_narratives": ["financial_instability", "withdrawal_panic"]
+  },
+  {
+    "id": "UH-020",
+    "text": "ABK customers cannot complete sign-in, and the help desk has stopped replying to complaints.",
+    "expected_narratives": ["service_disruption", "customer_support"]
+  },
+  {
+    "id": "UH-021",
+    "text": "Acme Bank will sponsor a city marathon this weekend.",
+    "expected_narratives": []
+  },
+  {
+    "id": "UH-022",
+    "text": "ABK published its revised holiday branch schedule.",
+    "expected_narratives": []
+  },
+  {
+    "id": "UH-023",
+    "text": "Checking the exchange rate before booking my holiday.",
+    "expected_narratives": []
+  },
+  {
+    "id": "UH-024",
+    "text": "I received a replacement debit card from the branch this afternoon.",
+    "expected_narratives": []
+  }
+]

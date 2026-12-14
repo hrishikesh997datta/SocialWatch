@@ -1,0 +1,60 @@
+{
+    "investigation_id": 3,
+    "dataset_type": "synthetic",
+    "test_type": "profile_image_similarity",
+    "description": "Accounts A-E use transformations of one source image. Account F uses an unrelated image.",
+    "accounts": [
+        {
+            "label": "A",
+            "account_id": 61,
+            "post_id": 407,
+            "expected_visual_group": "visual_source_1",
+            "profile_image": "sample_data/images/account_A_original.png"
+        },
+        {
+            "label": "B",
+            "account_id": 62,
+            "post_id": 408,
+            "expected_visual_group": "visual_source_1",
+            "profile_image": "sample_data/images/account_B_exact_copy.png"
+        },
+        {
+            "label": "C",
+            "account_id": 63,
+            "post_id": 409,
+            "expected_visual_group": "visual_source_1",
+            "profile_image": "sample_data/images/account_C_resized.png"
+        },
+        {
+            "label": "D",
+            "account_id": 64,
+            "post_id": 410,
+            "expected_visual_group": "visual_source_1",
+            "profile_image": "sample_data/images/account_D_compressed.jpg"
+        },
+        {
+            "label": "E",
+            "account_id": 65,
+            "post_id": 411,
+            "expected_visual_group": "visual_source_1",
+            "profile_image": "sample_data/images/account_E_modified.png"
+        },
+        {
+            "label": "F",
+            "account_id": 66,
+            "post_id": 412,
+            "expected_visual_group": "unrelated_source_1",
+            "profile_image": "sample_data/images/account_F_unrelated.png"
+        }
+    ],
+    "expected_related_accounts": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E"
+    ],
+    "expected_unrelated_accounts": [
+        "F"
+    ]
+}

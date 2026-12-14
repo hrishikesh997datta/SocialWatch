@@ -1,0 +1,7 @@
+﻿account_id,platform,username,image_type,image_path
+A,X,account_A,profile,sample_data\images\account_A_original.png
+B,Telegram,account_B,profile,sample_data\images\account_B_exact_copy.png
+C,YouTube,account_C,profile,sample_data\images\account_C_resized.png
+D,X,account_D,profile,sample_data\images\account_D_compressed.jpg
+E,Telegram,account_E,profile,sample_data\images\account_E_modified.png
+F,YouTube,account_F,profile,sample_data\images\account_F_unrelated.png

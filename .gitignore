@@ -1,0 +1,43 @@
+.env
+*.session
+*.session-journal
+__pycache__/
+*.pyc
+# Virtual environments
+venv/
+.venv/
+
+# Databases and backups
+*.db
+*.sqlite
+*.sqlite3
+backups/
+demo_runtime/
+
+# Generated reports and exports
+exports/
+
+# Python and test cache
+.pytest_cache/
+.mypy_cache/
+
+# Local test runtime
+test_runtime/
+
+# Backup and duplicate files
+socialwatch_before_option2.py
+SocialWatch_README.md
+
+# Empty placeholder files
+app.py
+config.py
+
+# Full environment freeze; use requirements.txt
+requirements-migration.txt
+
+# Real Telegram-collected media
+sample_data/telegram_cv/
+
+# Excluded backup source files
+collectors/telegram_collector_old.py
+database/repository_backup.py

@@ -1,0 +1,389 @@
+{
+  "dataset": "SocialWatch Image Reuse Controlled Test",
+  "version": "1.0",
+  "seed": 20261213,
+  "synthetic_only": true,
+  "definition": "Positive pairs share source_image_id; negative pairs have different source_image_id.",
+  "summary": {
+    "images_total": 30,
+    "accounts": 12,
+    "source_lineages": 16,
+    "reused_source_lineages": 8,
+    "expected_positive_pairs": 21,
+    "expected_negative_pairs": 414,
+    "variant_counts": {
+      "original": 8,
+      "exact_copy": 4,
+      "resize_compress": 6,
+      "crop_modified": 4,
+      "unrelated": 8
+    }
+  },
+  "expected_positive_pairs": [
+    {
+      "image_a": "sample_data/image_reuse_test/images/src01_original_1.jpg",
+      "image_b": "sample_data/image_reuse_test/images/src01_exact_copy_2.jpg",
+      "source_image_id": "SRC01",
+      "account_a": "account_01",
+      "account_b": "account_02"
+    },
+    {
+      "image_a": "sample_data/image_reuse_test/images/src01_original_1.jpg",
+      "image_b": "sample_data/image_reuse_test/images/src01_resize_compress_3.jpg",
+      "source_image_id": "SRC01",
+      "account_a": "account_01",
+      "account_b": "account_03"
+    },
+    {
+      "image_a": "sample_data/image_reuse_test/images/src01_exact_copy_2.jpg",
+      "image_b": "sample_data/image_reuse_test/images/src01_resize_compress_3.jpg",
+      "source_image_id": "SRC01",
+      "account_a": "account_02",
+      "account_b": "account_03"
+    },
+    {
+      "image_a": "sample_data/image_reuse_test/images/src02_original_1.jpg",
+      "image_b": "sample_data/image_reuse_test/images/src02_resize_compress_2.jpg",
+      "source_image_id": "SRC02",
+      "account_a": "account_04",
+      "account_b": "account_05"
+    },
+    {
+      "image_a": "sample_data/image_reuse_test/images/src03_original_1.jpg",
+      "image_b": "sample_data/image_reuse_test/images/src03_resize_compress_2.jpg",
+      "source_image_id": "SRC03",
+      "account_a": "account_06",
+      "account_b": "account_07"
+    },
+    {
+      "image_a": "sample_data/image_reuse_test/images/src03_original_1.jpg",
+      "image_b": "sample_data/image_reuse_test/images/src03_crop_modified_3.jpg",
+      "source_image_id": "SRC03",
+      "account_a": "account_06",
+      "account_b": "account_08"
+    },
+    {
+      "image_a": "sample_data/image_reuse_test/images/src03_resize_compress_2.jpg",
+      "image_b": "sample_data/image_reuse_test/images/src03_crop_modified_3.jpg",
+      "source_image_id": "SRC03",
+      "account_a": "account_07",
+      "account_b": "account_08"
+    },
+    {
+      "image_a": "sample_data/image_reuse_test/images/src04_original_1.jpg",
+      "image_b": "sample_data/image_reuse_test/images/src04_exact_copy_2.jpg",
+      "source_image_id": "SRC04",
+      "account_a": "account_09",
+      "account_b": "account_10"
+    },
+    {
+      "image_a": "sample_data/image_reuse_test/images/src04_original_1.jpg",
+      "image_b": "sample_data/image_reuse_test/images/src04_crop_modified_3.jpg",
+      "source_image_id": "SRC04",
+      "account_a": "account_09",
+      "account_b": "account_11"
+    },
+    {
+      "image_a": "sample_data/image_reuse_test/images/src04_exact_copy_2.jpg",
+      "image_b": "sample_data/image_reuse_test/images/src04_crop_modified_3.jpg",
+      "source_image_id": "SRC04",
+      "account_a": "account_10",
+      "account_b": "account_11"
+    },
+    {
+      "image_a": "sample_data/image_reuse_test/images/src05_original_1.jpg",
+      "image_b": "sample_data/image_reuse_test/images/src05_resize_compress_2.jpg",
+      "source_image_id": "SRC05",
+      "account_a": "account_12",
+      "account_b": "account_01"
+    },
+    {
+      "image_a": "sample_data/image_reuse_test/images/src06_original_1.jpg",
+      "image_b": "sample_data/image_reuse_test/images/src06_exact_copy_2.jpg",
+      "source_image_id": "SRC06",
+      "account_a": "account_02",
+      "account_b": "account_03"
+    },
+    {
+      "image_a": "sample_data/image_reuse_test/images/src07_original_1.jpg",
+      "image_b": "sample_data/image_reuse_test/images/src07_resize_compress_2.jpg",
+      "source_image_id": "SRC07",
+      "account_a": "account_04",
+      "account_b": "account_05"
+    },
+    {
+      "image_a": "sample_data/image_reuse_test/images/src07_original_1.jpg",
+      "image_b": "sample_data/image_reuse_test/images/src07_crop_modified_3.jpg",
+      "source_image_id": "SRC07",
+      "account_a": "account_04",
+      "account_b": "account_06"
+    },
+    {
+      "image_a": "sample_data/image_reuse_test/images/src07_resize_compress_2.jpg",
+      "image_b": "sample_data/image_reuse_test/images/src07_crop_modified_3.jpg",
+      "source_image_id": "SRC07",
+      "account_a": "account_05",
+      "account_b": "account_06"
+    },
+    {
+      "image_a": "sample_data/image_reuse_test/images/src08_original_1.jpg",
+      "image_b": "sample_data/image_reuse_test/images/src08_exact_copy_2.jpg",
+      "source_image_id": "SRC08",
+      "account_a": "account_07",
+      "account_b": "account_08"
+    },
+    {
+      "image_a": "sample_data/image_reuse_test/images/src08_original_1.jpg",
+      "image_b": "sample_data/image_reuse_test/images/src08_resize_compress_3.jpg",
+      "source_image_id": "SRC08",
+      "account_a": "account_07",
+      "account_b": "account_09"
+    },
+    {
+      "image_a": "sample_data/image_reuse_test/images/src08_original_1.jpg",
+      "image_b": "sample_data/image_reuse_test/images/src08_crop_modified_4.jpg",
+      "source_image_id": "SRC08",
+      "account_a": "account_07",
+      "account_b": "account_10"
+    },
+    {
+      "image_a": "sample_data/image_reuse_test/images/src08_exact_copy_2.jpg",
+      "image_b": "sample_data/image_reuse_test/images/src08_resize_compress_3.jpg",
+      "source_image_id": "SRC08",
+      "account_a": "account_08",
+      "account_b": "account_09"
+    },
+    {
+      "image_a": "sample_data/image_reuse_test/images/src08_exact_copy_2.jpg",
+      "image_b": "sample_data/image_reuse_test/images/src08_crop_modified_4.jpg",
+      "source_image_id": "SRC08",
+      "account_a": "account_08",
+      "account_b": "account_10"
+    },
+    {
+      "image_a": "sample_data/image_reuse_test/images/src08_resize_compress_3.jpg",
+      "image_b": "sample_data/image_reuse_test/images/src08_crop_modified_4.jpg",
+      "source_image_id": "SRC08",
+      "account_a": "account_09",
+      "account_b": "account_10"
+    }
+  ],
+  "images": [
+    {
+      "image_path": "sample_data/image_reuse_test/images/src01_original_1.jpg",
+      "account_id": "account_01",
+      "source_image_id": "SRC01",
+      "variant": "original",
+      "message_id": "MSG-0001"
+    },
+    {
+      "image_path": "sample_data/image_reuse_test/images/src01_exact_copy_2.jpg",
+      "account_id": "account_02",
+      "source_image_id": "SRC01",
+      "variant": "exact_copy",
+      "message_id": "MSG-0002"
+    },
+    {
+      "image_path": "sample_data/image_reuse_test/images/src01_resize_compress_3.jpg",
+      "account_id": "account_03",
+      "source_image_id": "SRC01",
+      "variant": "resize_compress",
+      "message_id": "MSG-0003"
+    },
+    {
+      "image_path": "sample_data/image_reuse_test/images/src02_original_1.jpg",
+      "account_id": "account_04",
+      "source_image_id": "SRC02",
+      "variant": "original",
+      "message_id": "MSG-0004"
+    },
+    {
+      "image_path": "sample_data/image_reuse_test/images/src02_resize_compress_2.jpg",
+      "account_id": "account_05",
+      "source_image_id": "SRC02",
+      "variant": "resize_compress",
+      "message_id": "MSG-0005"
+    },
+    {
+      "image_path": "sample_data/image_reuse_test/images/src03_original_1.jpg",
+      "account_id": "account_06",
+      "source_image_id": "SRC03",
+      "variant": "original",
+      "message_id": "MSG-0006"
+    },
+    {
+      "image_path": "sample_data/image_reuse_test/images/src03_resize_compress_2.jpg",
+      "account_id": "account_07",
+      "source_image_id": "SRC03",
+      "variant": "resize_compress",
+      "message_id": "MSG-0007"
+    },
+    {
+      "image_path": "sample_data/image_reuse_test/images/src03_crop_modified_3.jpg",
+      "account_id": "account_08",
+      "source_image_id": "SRC03",
+      "variant": "crop_modified",
+      "message_id": "MSG-0008"
+    },
+    {
+      "image_path": "sample_data/image_reuse_test/images/src04_original_1.jpg",
+      "account_id": "account_09",
+      "source_image_id": "SRC04",
+      "variant": "original",
+      "message_id": "MSG-0009"
+    },
+    {
+      "image_path": "sample_data/image_reuse_test/images/src04_exact_copy_2.jpg",
+      "account_id": "account_10",
+      "source_image_id": "SRC04",
+      "variant": "exact_copy",
+      "message_id": "MSG-0010"
+    },
+    {
+      "image_path": "sample_data/image_reuse_test/images/src04_crop_modified_3.jpg",
+      "account_id": "account_11",
+      "source_image_id": "SRC04",
+      "variant": "crop_modified",
+      "message_id": "MSG-0011"
+    },
+    {
+      "image_path": "sample_data/image_reuse_test/images/src05_original_1.jpg",
+      "account_id": "account_12",
+      "source_image_id": "SRC05",
+      "variant": "original",
+      "message_id": "MSG-0012"
+    },
+    {
+      "image_path": "sample_data/image_reuse_test/images/src05_resize_compress_2.jpg",
+      "account_id": "account_01",
+      "source_image_id": "SRC05",
+      "variant": "resize_compress",
+      "message_id": "MSG-0013"
+    },
+    {
+      "image_path": "sample_data/image_reuse_test/images/src06_original_1.jpg",
+      "account_id": "account_02",
+      "source_image_id": "SRC06",
+      "variant": "original",
+      "message_id": "MSG-0014"
+    },
+    {
+      "image_path": "sample_data/image_reuse_test/images/src06_exact_copy_2.jpg",
+      "account_id": "account_03",
+      "source_image_id": "SRC06",
+      "variant": "exact_copy",
+      "message_id": "MSG-0015"
+    },
+    {
+      "image_path": "sample_data/image_reuse_test/images/src07_original_1.jpg",
+      "account_id": "account_04",
+      "source_image_id": "SRC07",
+      "variant": "original",
+      "message_id": "MSG-0016"
+    },
+    {
+      "image_path": "sample_data/image_reuse_test/images/src07_resize_compress_2.jpg",
+      "account_id": "account_05",
+      "source_image_id": "SRC07",
+      "variant": "resize_compress",
+      "message_id": "MSG-0017"
+    },
+    {
+      "image_path": "sample_data/image_reuse_test/images/src07_crop_modified_3.jpg",
+      "account_id": "account_06",
+      "source_image_id": "SRC07",
+      "variant": "crop_modified",
+      "message_id": "MSG-0018"
+    },
+    {
+      "image_path": "sample_data/image_reuse_test/images/src08_original_1.jpg",
+      "account_id": "account_07",
+      "source_image_id": "SRC08",
+      "variant": "original",
+      "message_id": "MSG-0019"
+    },
+    {
+      "image_path": "sample_data/image_reuse_test/images/src08_exact_copy_2.jpg",
+      "account_id": "account_08",
+      "source_image_id": "SRC08",
+      "variant": "exact_copy",
+      "message_id": "MSG-0020"
+    },
+    {
+      "image_path": "sample_data/image_reuse_test/images/src08_resize_compress_3.jpg",
+      "account_id": "account_09",
+      "source_image_id": "SRC08",
+      "variant": "resize_compress",
+      "message_id": "MSG-0021"
+    },
+    {
+      "image_path": "sample_data/image_reuse_test/images/src08_crop_modified_4.jpg",
+      "account_id": "account_10",
+      "source_image_id": "SRC08",
+      "variant": "crop_modified",
+      "message_id": "MSG-0022"
+    },
+    {
+      "image_path": "sample_data/image_reuse_test/images/neg01_unrelated.jpg",
+      "account_id": "account_01",
+      "source_image_id": "NEG01",
+      "variant": "unrelated",
+      "message_id": "MSG-0023"
+    },
+    {
+      "image_path": "sample_data/image_reuse_test/images/neg02_unrelated.jpg",
+      "account_id": "account_02",
+      "source_image_id": "NEG02",
+      "variant": "unrelated",
+      "message_id": "MSG-0024"
+    },
+    {
+      "image_path": "sample_data/image_reuse_test/images/neg03_unrelated.jpg",
+      "account_id": "account_03",
+      "source_image_id": "NEG03",
+      "variant": "unrelated",
+      "message_id": "MSG-0025"
+    },
+    {
+      "image_path": "sample_data/image_reuse_test/images/neg04_unrelated.jpg",
+      "account_id": "account_04",
+      "source_image_id": "NEG04",
+      "variant": "unrelated",
+      "message_id": "MSG-0026"
+    },
+    {
+      "image_path": "sample_data/image_reuse_test/images/neg05_unrelated.jpg",
+      "account_id": "account_05",
+      "source_image_id": "NEG05",
+      "variant": "unrelated",
+      "message_id": "MSG-0027"
+    },
+    {
+      "image_path": "sample_data/image_reuse_test/images/neg06_unrelated.jpg",
+      "account_id": "account_06",
+      "source_image_id": "NEG06",
+      "variant": "unrelated",
+      "message_id": "MSG-0028"
+    },
+    {
+      "image_path": "sample_data/image_reuse_test/images/neg07_unrelated.jpg",
+      "account_id": "account_07",
+      "source_image_id": "NEG07",
+      "variant": "unrelated",
+      "message_id": "MSG-0029"
+    },
+    {
+      "image_path": "sample_data/image_reuse_test/images/neg08_unrelated.jpg",
+      "account_id": "account_08",
+      "source_image_id": "NEG08",
+      "variant": "unrelated",
+      "message_id": "MSG-0030"
+    }
+  ],
+  "notes": [
+    "All images and accounts are synthetic.",
+    "Ground truth is image lineage, not proof of coordination.",
+    "Transformed positives are expected labels, not guaranteed detections.",
+    "Run commands from SocialWatch project root."
+  ]
+}

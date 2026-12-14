@@ -1,0 +1,283 @@
+
+[
+  {
+    "id": "CH-001",
+    "text": "People are saying Acme Bank might be in serious financial trouble.",
+    "expected_narratives": ["financial_instability"],
+    "organisation_mentioned": true,
+    "test_type": "paraphrase"
+  },
+  {
+    "id": "CH-002",
+    "text": "Heard Acme Bank's finances are not looking good lately.",
+    "expected_narratives": ["financial_instability"],
+    "organisation_mentioned": true,
+    "test_type": "informal"
+  },
+  {
+    "id": "CH-003",
+    "text": "Is ABK financially stable? Seeing some worrying discussions.",
+    "expected_narratives": ["financial_instability"],
+    "organisation_mentioned": true,
+    "test_type": "alias"
+  },
+  {
+    "id": "CH-004",
+    "text": "The bank's balance sheet is apparently under pressure.",
+    "expected_narratives": ["financial_instability"],
+    "organisation_mentioned": false,
+    "test_type": "implicit_reference"
+  },
+  {
+    "id": "CH-005",
+    "text": "Acme Bank is finished financially. At least that's what people online claim.",
+    "expected_narratives": ["financial_instability"],
+    "organisation_mentioned": true,
+    "test_type": "attributed_claim"
+  },
+  {
+    "id": "CH-006",
+    "text": "Nothing to worry about, apparently Acme Bank is totally broke!",
+    "expected_narratives": ["financial_instability"],
+    "organisation_mentioned": true,
+    "test_type": "sarcasm"
+  },
+  {
+    "id": "CH-007",
+    "text": "Customers are questioning whether their deposits are safe at Acme Bank.",
+    "expected_narratives": ["financial_instability"],
+    "organisation_mentioned": true,
+    "test_type": "paraphrase"
+  },
+  {
+    "id": "CH-008",
+    "text": "ABK's financial position is being questioned across social media.",
+    "expected_narratives": ["financial_instability"],
+    "organisation_mentioned": true,
+    "test_type": "alias"
+  },
+  {
+    "id": "CH-009",
+    "text": "Get ur money out of Acme Bank before its too late!",
+    "expected_narratives": ["withdrawal_panic"],
+    "organisation_mentioned": true,
+    "test_type": "slang"
+  },
+  {
+    "id": "CH-010",
+    "text": "Everyone should pull their deposits from ABK now.",
+    "expected_narratives": ["withdrawal_panic"],
+    "organisation_mentioned": true,
+    "test_type": "paraphrase"
+  },
+  {
+    "id": "CH-011",
+    "text": "Don't leave a single rupee in Acme Bank, share this warning.",
+    "expected_narratives": ["withdrawal_panic"],
+    "organisation_mentioned": true,
+    "test_type": "informal"
+  },
+  {
+    "id": "CH-012",
+    "text": "Forward this message: withdraw all savings immediately.",
+    "expected_narratives": ["withdrawal_panic"],
+    "organisation_mentioned": false,
+    "test_type": "implicit_reference"
+  },
+  {
+    "id": "CH-013",
+    "text": "ABK customers are being urged to move their money elsewhere.",
+    "expected_narratives": ["withdrawal_panic"],
+    "organisation_mentioned": true,
+    "test_type": "paraphrase"
+  },
+  {
+    "id": "CH-014",
+    "text": "This is NOT a warning to withdraw from Acme Bank. Just kidding, take your money out!",
+    "expected_narratives": ["withdrawal_panic"],
+    "organisation_mentioned": true,
+    "test_type": "contradictory"
+  },
+  {
+    "id": "CH-015",
+    "text": "People are advising account holders to empty their accounts at the bank.",
+    "expected_narratives": ["withdrawal_panic"],
+    "organisation_mentioned": false,
+    "test_type": "implicit_reference"
+  },
+  {
+    "id": "CH-016",
+    "text": "Saw posts telling ABK users to transfer their deposits elsewhere.",
+    "expected_narratives": ["withdrawal_panic"],
+    "organisation_mentioned": true,
+    "test_type": "paraphrase"
+  },
+  {
+    "id": "CH-017",
+    "text": "Acme Bank app keeps crashing whenever I try to log in.",
+    "expected_narratives": ["service_disruption"],
+    "organisation_mentioned": true,
+    "test_type": "informal"
+  },
+  {
+    "id": "CH-018",
+    "text": "Can't access online banking since this morning. Anyone else?",
+    "expected_narratives": ["service_disruption"],
+    "organisation_mentioned": false,
+    "test_type": "implicit_reference"
+  },
+  {
+    "id": "CH-019",
+    "text": "ABK's mobile application is showing errors during login.",
+    "expected_narratives": ["service_disruption"],
+    "organisation_mentioned": true,
+    "test_type": "alias"
+  },
+  {
+    "id": "CH-020",
+    "text": "Payments are failing repeatedly through Acme Bank's app.",
+    "expected_narratives": ["service_disruption"],
+    "organisation_mentioned": true,
+    "test_type": "paraphrase"
+  },
+  {
+    "id": "CH-021",
+    "text": "The banking website has been down for hours.",
+    "expected_narratives": ["service_disruption"],
+    "organisation_mentioned": false,
+    "test_type": "implicit_reference"
+  },
+  {
+    "id": "CH-022",
+    "text": "Acme Bank login is broken again lol.",
+    "expected_narratives": ["service_disruption"],
+    "organisation_mentioned": true,
+    "test_type": "slang"
+  },
+  {
+    "id": "CH-023",
+    "text": "ABK customers report failed transfers and inaccessible accounts.",
+    "expected_narratives": ["service_disruption"],
+    "organisation_mentioned": true,
+    "test_type": "paraphrase"
+  },
+  {
+    "id": "CH-024",
+    "text": "Can't login, app says something went wrong. Fix this ASAP!",
+    "expected_narratives": ["service_disruption"],
+    "organisation_mentioned": false,
+    "test_type": "informal"
+  },
+  {
+    "id": "CH-025",
+    "text": "Acme Bank customer care has ignored my complaint for three days.",
+    "expected_narratives": ["customer_support"],
+    "organisation_mentioned": true,
+    "test_type": "complaint"
+  },
+  {
+    "id": "CH-026",
+    "text": "Anyone got a response from ABK support? Still waiting.",
+    "expected_narratives": ["customer_support"],
+    "organisation_mentioned": true,
+    "test_type": "informal"
+  },
+  {
+    "id": "CH-027",
+    "text": "Need help resolving an issue with my bank account.",
+    "expected_narratives": ["customer_support"],
+    "organisation_mentioned": false,
+    "test_type": "implicit_reference"
+  },
+  {
+    "id": "CH-028",
+    "text": "Acme Bank's helpline is useless. Nobody answers.",
+    "expected_narratives": ["customer_support"],
+    "organisation_mentioned": true,
+    "test_type": "complaint"
+  },
+  {
+    "id": "CH-029",
+    "text": "Pls help, ABK hasn't replied to my ticket.",
+    "expected_narratives": ["customer_support"],
+    "organisation_mentioned": true,
+    "test_type": "abbreviation"
+  },
+  {
+    "id": "CH-030",
+    "text": "Customer service needs to do a better job handling complaints.",
+    "expected_narratives": ["customer_support"],
+    "organisation_mentioned": false,
+    "test_type": "general"
+  },
+  {
+    "id": "CH-031",
+    "text": "Acme Bank app is down and customer care is not responding.",
+    "expected_narratives": ["service_disruption", "customer_support"],
+    "organisation_mentioned": true,
+    "test_type": "multi_narrative"
+  },
+  {
+    "id": "CH-032",
+    "text": "Customers are withdrawing money because the banking app keeps failing.",
+    "expected_narratives": ["withdrawal_panic", "service_disruption"],
+    "organisation_mentioned": false,
+    "test_type": "multi_narrative"
+  },
+  {
+    "id": "CH-033",
+    "text": "Acme Bank denies financial problems, but customers are still worried about deposits.",
+    "expected_narratives": ["financial_instability"],
+    "organisation_mentioned": true,
+    "test_type": "attributed_claim"
+  },
+  {
+    "id": "CH-034",
+    "text": "The app works fine today. No login issues on my side.",
+    "expected_narratives": [],
+    "organisation_mentioned": false,
+    "test_type": "negative_control"
+  },
+  {
+    "id": "CH-035",
+    "text": "Acme Bank announced a new branch opening in Mumbai.",
+    "expected_narratives": [],
+    "organisation_mentioned": true,
+    "test_type": "negative_control"
+  },
+  {
+    "id": "CH-036",
+    "text": "I received my salary in my ABK account today.",
+    "expected_narratives": [],
+    "organisation_mentioned": true,
+    "test_type": "negative_control"
+  },
+  {
+    "id": "CH-037",
+    "text": "What are the interest rates offered by Acme Bank?",
+    "expected_narratives": [],
+    "organisation_mentioned": true,
+    "test_type": "negative_control"
+  },
+  {
+    "id": "CH-038",
+    "text": "The weather is great today. Going out for lunch.",
+    "expected_narratives": [],
+    "organisation_mentioned": false,
+    "test_type": "negative_control"
+  },
+  {
+    "id": "CH-039",
+    "text": "Some users say the bank is unstable, others say everything is normal.",
+    "expected_narratives": ["financial_instability"],
+    "organisation_mentioned": false,
+    "test_type": "ambiguous"
+  },
+  {
+    "id": "CH-040",
+    "text": "Acme Bank has excellent customer support, and my issue was resolved quickly.",
+    "expected_narratives": [],
+    "organisation_mentioned": true,
+    "test_type": "negative_control"
+  }
+]
