@@ -8,7 +8,7 @@ SocialWatch is a Python-based prototype for collecting, importing, processing an
 
 The project supports investigations across Telegram, X and YouTube. It includes live public-channel collection for Telegram, synthetic-data workflows for X and YouTube, and CSV/JSON import for externally supplied datasets.
 
-## 1\. Evaluator dataset import
+## 1. Evaluator dataset import
 
 SocialWatch provides a command-line importer for evaluator-provided synthetic social-media datasets.
 
@@ -25,7 +25,7 @@ The importer:
 9. Reuses matching existing posts rather than inserting duplicates.
 10. Writes an import summary JSON file.
 
-The importer is implemented in `collectors/file\\\\\\\_importer.py`.
+The importer is implemented in `collectors/file_importer.py`.
 
 ### Supported platforms
 
@@ -43,13 +43,13 @@ Every post record must contain all five required fields. Use either the standard
 
 |Standard field|Accepted aliases|Description|Example|
 |-|-|-|-|
-|`platform`|`source\\\\\\\_platform`|Source platform|`telegram`|
-|`external\\\\\\\_post\\\\\\\_id`|`post\\\\\\\_id`, `id`|Post identifier|`TG-001`|
-|`username`|`author`, `account\\\\\\\_username`|Username or channel name|`news\\\\\\\_channel`|
+|`platform`|`source_platform`|Source platform|`telegram`|
+|`external_post_id`|`post_id`, `id`|Post identifier|`TG-001`|
+|`username`|`author`, `account_username`|Username or channel name|`news_channel`|
 |`text`|`content`, `message`, `description`|Post text/content|`Customers are discussing Acme Bank.`|
-|`published\\\\\\\_at`|`timestamp`, `date`, `created\\\\\\\_at`|Publication date/time|`2026-12-10T10:30:00Z`|
+|`published_at`|`timestamp`, `date`, `created_at`|Publication date/time|`2026-12-10T10:30:00Z`|
 
-Aliases are exact and case-sensitive. For example, `post\\\\\\\_id` is supported, but `Post\\\\\\\_ID` is not.
+Aliases are exact and case-sensitive. For example, `post_id` is supported, but `Post_ID` is not.
 
 ### 1.2 Optional fields
 
@@ -57,15 +57,15 @@ Optional fields may be omitted. If an optional engagement metric is blank or mis
 
 |Standard field|Accepted aliases|Description|Example|
 |-|-|-|-|
-|`external\\\\\\\_account\\\\\\\_id`|`account\\\\\\\_id`|External account/channel identifier|`CHAN-001`|
-|`display\\\\\\\_name`|`author\\\\\\\_name`|Account display name|`News Channel`|
-|`post\\\\\\\_url`|`url`, `link`|Original post URL|`https://example.com/post/1`|
-|`likes`|`like\\\\\\\_count`|Like count|`25`|
-|`shares`|`share\\\\\\\_count`, `retweets`|Share/retweet count|`10`|
-|`views`|`view\\\\\\\_count`|View count|`500`|
-|`comments`|`comment\\\\\\\_count`|Comment count|`8`|
-|`media\\\\\\\_type`|—|Media type supplied by the dataset|`image`|
-|`media\\\\\\\_urls`|`media\\\\\\\_url`|One media URL or a list of media URLs|`https://example.com/image.jpg`|
+|`external_account_id`|`account_id`|External account/channel identifier|`CHAN-001`|
+|`display_name`|`author_name`|Account display name|`News Channel`|
+|`post_url`|`url`, `link`|Original post URL|`https://example.com/post/1`|
+|`likes`|`like_count`|Like count|`25`|
+|`shares`|`share_count`, `retweets`|Share/retweet count|`10`|
+|`views`|`view_count`|View count|`500`|
+|`comments`|`comment_count`|Comment count|`8`|
+|`media_type`|—|Media type supplied by the dataset|`image`|
+|`media_urls`|`media_url`|One media URL or a list of media URLs|`https://example.com/image.jpg`|
 |`language`|`lang`|Language code or label|`en`|
 
 The importer stores the original input record in the post's raw metadata for traceability.
@@ -102,27 +102,27 @@ Boolean and non-finite values are rejected.
 
 ### 1.5 Media URL input
 
-`media\\\\\\\_urls` / `media\\\\\\\_url` accepts:
+`media_urls` / `media_url` accepts:
 
 * A single URL string.
 * A JSON array represented as a list.
-* A string containing a JSON array, for example `\\\\\\\["https://example.com/a.jpg","https://example.com/b.jpg"]`.
+* A string containing a JSON array, for example `["https://example.com/a.jpg","https://example.com/b.jpg"]`.
 
 A plain string is treated as one media URL. This importer records media references; it does not, by itself, download or analyse media.
 
-## 2\. Input file formats
+## 2. Input file formats
 
 ### 2.1 CSV format
 
 CSV files must have a header row. Header names must match one of the supported field names or aliases exactly.
 
-Example file: `evaluator\\\\\\\_input.csv`
+Example file: `evaluator_input.csv`
 
 ```csv
-platform,post\\\\\\\_id,username,account\\\\\\\_id,text,published\\\\\\\_at,url,likes,shares,views,comments
-telegram,TG-001,news\\\\\\\_channel,CHAN-001,"Customers are discussing Acme Bank.",2026-12-10T10:30:00Z,https://example.com/tg/1,10,2,100,3
-x,X-001,user\\\\\\\_alpha,USER-001,"Concerns about Acme Bank services.",2026-12-11T11:00:00Z,https://example.com/x/1,25,5,500,8
-youtube,YT-001,finance\\\\\\\_channel,CHAN-002,"Discussion about Acme Bank.",2026-12-12T12:00:00Z,https://example.com/yt/1,40,3,1200,6
+platform,post_id,username,account_id,text,published_at,url,likes,shares,views,comments
+telegram,TG-001,news_channel,CHAN-001,"Customers are discussing Acme Bank.",2026-12-10T10:30:00Z,https://example.com/tg/1,10,2,100,3
+x,X-001,user_alpha,USER-001,"Concerns about Acme Bank services.",2026-12-11T11:00:00Z,https://example.com/x/1,25,5,500,8
+youtube,YT-001,finance_channel,CHAN-002,"Discussion about Acme Bank.",2026-12-12T12:00:00Z,https://example.com/yt/1,40,3,1200,6
 ```
 
 The CSV reader supports UTF-8 with or without a byte-order mark (BOM).
@@ -134,18 +134,18 @@ JSON input may be either:
 * A top-level array of post objects; or
 * An object containing a `posts` array.
 
-Example file: `evaluator\\\\\\\_input.json`
+Example file: `evaluator_input.json`
 
 ```json
 {
-  "posts": \\\\\\\[
+  "posts": [
     {
       "platform": "telegram",
-      "post\\\\\\\_id": "TG-001",
-      "username": "news\\\\\\\_channel",
-      "account\\\\\\\_id": "CHAN-001",
+      "post_id": "TG-001",
+      "username": "news_channel",
+      "account_id": "CHAN-001",
       "text": "Customers are discussing Acme Bank.",
-      "published\\\\\\\_at": "2026-12-10T10:30:00Z",
+      "published_at": "2026-12-10T10:30:00Z",
       "url": "https://example.com/tg/1",
       "likes": 10,
       "shares": 2,
@@ -154,11 +154,11 @@ Example file: `evaluator\\\\\\\_input.json`
     },
     {
       "platform": "x",
-      "post\\\\\\\_id": "X-001",
-      "username": "user\\\\\\\_alpha",
-      "account\\\\\\\_id": "USER-001",
+      "post_id": "X-001",
+      "username": "user_alpha",
+      "account_id": "USER-001",
       "text": "Concerns about Acme Bank services.",
-      "published\\\\\\\_at": "2026-12-11T11:00:00Z",
+      "published_at": "2026-12-11T11:00:00Z",
       "url": "https://example.com/x/1",
       "likes": 25,
       "shares": 5,
@@ -171,7 +171,7 @@ Example file: `evaluator\\\\\\\_input.json`
 
 A JSON file containing neither a top-level list nor an object with a list-valued `posts` key is rejected.
 
-## 3\. Running the importer
+## 3. Running the importer
 
 Run commands from the SocialWatch project root with the project's Python virtual environment activated.
 
@@ -180,23 +180,23 @@ Run commands from the SocialWatch project root with the project's Python virtual
 For CSV:
 
 ```powershell
-python -m collectors.file\\\\\\\_importer `
-  --file .\\\\\\\\evaluator\\\\\\\_input.csv `
+python -m collectors.file_importer `
+  --file .\evaluator_input.csv `
   --topic "Acme Bank monitoring" `
   --start-date 2026-12-01 `
   --end-date 2026-12-13 `
-  --db-path .\\\\\\\\socialwatch.db
+  --db-path .\demo_runtime\import_test.db
 ```
 
 For JSON, replace the input filename:
 
 ```powershell
-python -m collectors.file\\\\\\\_importer `
-  --file .\\\\\\\\evaluator\\\\\\\_input.json `
+python -m collectors.file_importer `
+  --file .\evaluator_input.json `
   --topic "Acme Bank monitoring" `
   --start-date 2026-12-01 `
   --end-date 2026-12-13 `
-  --db-path .\\\\\\\\socialwatch.db
+  --db-path .\demo_runtime\import_test.db
 ```
 
 ### 3.2 Arguments
@@ -211,14 +211,14 @@ python -m collectors.file\\\\\\\_importer `
 
 The end date cannot be earlier than the start date.
 
-**Testing recommendation:** Use a separate test database path during evaluation dry-runs, for example `.\\\\\\\\test\\\\\\\_runtime\\\\\\\\import\\\\\\\_test.db`. Use the intended project database only when you deliberately want to persist the imported investigation there.
+**Testing recommendation:** Use a separate test database path during evaluation dry-runs, for example `.\test_runtime\import_test.db`. Use the intended project database only when you deliberately want to persist the imported investigation there.
 
 ### 3.3 Output
 
 The importer prints an import summary and writes a JSON summary file to:
 
 ```text
-exports/import\\\\\\\_summary\\\\\\\_<investigation\\\\\\\_id>.json
+exports/import_summary_<investigation_id>.json
 ```
 
 The summary includes:
@@ -237,28 +237,28 @@ The summary includes:
 Records are validated individually.
 
 * Records outside the requested date range are excluded.
-* Malformed records are listed in `rejected\\\\\\\_rows`.
+* Malformed records are listed in `rejected_rows`.
 * Valid records can still be imported when other records are rejected.
 * If no valid records remain in the requested date range, the import fails without creating an investigation.
 * Valid posts are grouped by platform and added to one investigation.
 * Matching existing posts may be reused rather than inserted again.
 * The CLI returns a non-zero exit code if records were rejected or persistence errors occurred, even if other valid records were imported. Review the printed summary and JSON summary file rather than relying on the exit code alone.
 
-## 4\. Evaluator input checklist
+## 4. Evaluator input checklist
 
 Before submitting a dataset, check that:
 
-* \[ ] The file is `.csv` or `.json`.
-* \[ ] CSV has a header row, or JSON uses a top-level array / `posts` array.
-* \[ ] Every record has a supported platform value.
-* \[ ] Every record has a post ID, username, text and publication timestamp.
-* \[ ] Field names match the supported names or aliases exactly, including case.
-* \[ ] Timestamps use a supported format.
-* \[ ] Engagement metrics are non-negative whole numbers.
-* \[ ] The requested start and end dates use `YYYY-MM-DD`.
-* \[ ] The selected date range includes the posts intended for the investigation.
+* [ ] The file is `.csv` or `.json`.
+* [ ] CSV has a header row, or JSON uses a top-level array / `posts` array.
+* [ ] Every record has a supported platform value.
+* [ ] Every record has a post ID, username, text and publication timestamp.
+* [ ] Field names match the supported names or aliases exactly, including case.
+* [ ] Timestamps use a supported format.
+* [ ] Engagement metrics are non-negative whole numbers.
+* [ ] The requested start and end dates use `YYYY-MM-DD`.
+* [ ] The selected date range includes the posts intended for the investigation.
 
-## 5\. Validation performed
+## 5. Validation performed
 
 The importer was tested with controlled synthetic datasets. The recorded tests included:
 
@@ -280,7 +280,7 @@ The importer was tested with controlled synthetic datasets. The recorded tests i
 
 These are controlled test results, not proof that every possible evaluator dataset or schema will work without adaptation.
 
-## 6\. Known limitations and validation boundaries
+## 6. Known limitations and validation boundaries
 
 * The importer supports the documented schema and aliases; it does not guarantee compatibility with arbitrary CSV or JSON structures.
 * Field names are case-sensitive.
@@ -292,7 +292,7 @@ These are controlled test results, not proof that every possible evaluator datas
 * Import success does not validate the truthfulness, completeness or authenticity of the supplied dataset.
 * Actual evaluator-provided data has not yet been tested. If its schema differs, a mapping or preprocessing step may be required.
 
-## 7\. Project overview and scope
+## 7. Project overview and scope
 
 SocialWatch is a Python-based prototype for controlled SOCMINT, social-media monitoring and misinformation-detection testing.
 
@@ -307,7 +307,7 @@ SocialWatch is a Python-based prototype for controlled SOCMINT, social-media mon
 
 The project combines collection, data persistence, similarity analysis, narrative analysis and coordination indicators in an investigation-oriented workflow.
 
-## 8\. Repository structure
+## 8. Repository structure
 
 ```text
 SocialWatch/
@@ -316,27 +316,27 @@ SocialWatch/
 ├── detection/        # Narrative and coordination detection
 ├── database/         # SQLite database and repository
 ├── tests/            # Tests and evaluation scripts
-├── sample\\\\\\\_data/      # Controlled sample datasets
+├── sample_data/      # Controlled sample datasets
 ├── socialwatch.py    # Main application
 ├── requirements.txt
 └── .env.example
 ```
 
-## 9\. Installation and setup
+## 9. Installation and setup
 
 ### Prerequisites
 
-* Python 3.x
+* Python 3.15.0 (development environment; fresh-install compatibility not yet verified)
 * Git
 * Telegram API credentials for live Telegram collection
 
 ### Install
 
 ```powershell
-git clone <repository-url>
+git clone https://github.com/hrishikesh997datta/SocialWatch.git
 cd SocialWatch
 python -m venv venv
-.\\venv\\Scripts\\Activate.ps1
+.\venv\Scripts\Activate.ps1
 python -m pip install --upgrade pip
 pip install -r requirements.txt
 ```
@@ -346,10 +346,32 @@ pip install -r requirements.txt
 Copy `.env.example` to `.env` and add your own Telegram API credentials.
 
 ```env
-TELEGRAM\_API\_ID=your\_telegram\_api\_id
-TELEGRAM\_API\_HASH=your\_telegram\_api\_hash
+TELEGRAM_API_ID=your_telegram_api_id
+TELEGRAM_API_HASH=your_telegram_api_hash
 ```
 
 Obtain credentials from https://my.telegram.org.
 
 Never commit `.env` or Telegram session files to Git.
+
+## 10. Run SocialWatch
+
+Activate the virtual environment and launch the application:
+
+```powershell
+python socialwatch.py
+```
+
+On startup, SocialWatch initializes the demo database at:
+
+`demo_runtime/socialwatch_demo.db`
+
+The application displays the main menu with the following options:
+
+- `1–4`: Existing collection and import workflows
+- `5`: Cross-Language Search
+- `C`: Open the collection/import menu for Telegram Live, synthetic X/YouTube, combined collection, and CSV/JSON import.
+
+The demo workflow uses the dedicated demo database and does not use the original `socialwatch.db`.
+
+Live Telegram collection requires valid Telegram API credentials in `.env`.
